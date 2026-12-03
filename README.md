@@ -7,7 +7,7 @@ Teaching notebooks for exploratory data analysis and regression, written to be e
 | `linear_regression_eda_and_house_prices.ipynb` | Data cleaning, missing values, scatter plots, least squares (`y = mx + c`), normalization, features & how to visualize them, train/validation/test split, linear → polynomial regression, underfitting & overfitting, multiple linear regression, leakage |
 | `titanic_eda.ipynb` | Kaggle Titanic EDA: understanding columns, cleaning, informative missing values, survival-rate charts, feature engineering, baselines, logistic regression, confusion matrix, overfitting with decision trees |
 
-Each notebook includes **🎤 Talking points** boxes for the instructor and exercises at the end.
+Each notebook explains every concept next to the code and ends with exercises.
 
 ## Setup
 
