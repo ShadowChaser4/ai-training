@@ -4,7 +4,7 @@ Teaching notebooks written to be explained step by step in class. Each one expla
 
 ## Day 2
 
-A 2-hour class: see `day_2/README.md` for the timed plan. Sections in the numbered notebooks are tagged 🟢 Basic, 🔵 Advanced or ⚪ Good to know.
+See `day_2/README.md` for what to teach. Sections in the numbered notebooks are tagged 🟢 Basic, 🔵 Advanced or ⚪ Good to know.
 
 ### In class
 
