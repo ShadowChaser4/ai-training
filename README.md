@@ -1,12 +1,12 @@
 # AI Training
 
-Teaching notebooks written to be explained step by step in class. Each one explains every concept next to the code.
+Step-by-step notebooks. Each one explains every concept next to the code.
 
 ## Day 2
 
-See `day_2/README.md` for what to teach. Sections in the numbered notebooks are tagged 🟢 Basic, 🔵 Advanced or ⚪ Good to know.
+Start with `day_2/README.md`. Sections in the numbered notebooks are tagged 🟢 Basic, 🔵 Advanced or ⚪ Good to know.
 
-### In class
+### Lessons
 
 | Notebook | Topics |
 |---|---|
@@ -21,7 +21,7 @@ See `day_2/README.md` for what to teach. Sections in the numbered notebooks are 
 |---|---|
 | `day_2/regression_basics.ipynb` | Simple linear regression, errors (MAE, MSE, RMSE, R²), train/test split (and what a validation set is), underfitting & overfitting |
 
-### Task for students
+### Your task
 
 | Notebook | Topics |
 |---|---|

@@ -3,8 +3,8 @@ Creates data/house_prices.csv: a synthetic house-price dataset with missing valu
 
 Run from the project root:   uv run python data/make_house_data.py
 
-Students don't need to read this file. It exists so the dataset is reproducible
-and so the instructor knows the "true" rules behind the prices.
+You don't need to read this file to use the notebooks. It exists so the dataset
+can be recreated, and it contains the "true" rules behind the prices.
 """
 from pathlib import Path
 
