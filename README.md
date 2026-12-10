@@ -33,6 +33,14 @@ Start with `day_2/README.md`. Sections in the numbered notebooks are tagged 🟢
 |---|---|
 | `day_2/extra/linear_regression_eda_and_house_prices.ipynb` | Longer version: data cleaning, least squares, normalization, features, polynomial and multiple linear regression, leakage |
 
+## Day 4
+
+| Notebook | Topics |
+|---|---|
+| `day_4/00_titanic_visualization.ipynb` | Charts of the Titanic data: gender, class, age, fare, family size, missing values |
+| `day_4/01_model_evaluation.ipynb` | Preprocessing pipelines, cross-validation, random forest, grid search, imbalanced data, comparing models, project (before clustering) |
+| `day_4/02_clustering.ipynb` | K-means, distance metrics, inertia, elbow, silhouette, where K-means fails (DBSCAN, Gaussian mixture) |
+
 ## Titanic EDA
 
 | Notebook | Topics |
