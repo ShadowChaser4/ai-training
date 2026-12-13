@@ -1,0 +1,2001 @@
+customer_id,contract,internet,months_with_us,monthly_fee,support_calls,late_payments,closing_fee,churned
+C5000,Monthly,Cable,19,48.25,2.0,1,25,1
+C5001,Monthly,Fiber,11,61.64,3.0,0,50,1
+C5002,One year,Fiber,19,,2.0,1,0,0
+C5003,Monthly,Fiber,17,73.68,0.0,2,25,1
+C5004,Monthly,DSL,46,,,2,0,0
+C5005,Two year,DSL,21,38.15,3.0,0,0,0
+C5006,Monthly,Cable,10,37.29,0.0,1,0,0
+C5007,Monthly,Cable,1,46.41,2.0,1,25,1
+C5008,Two year,DSL,35,34.9,1.0,0,0,0
+C5009,One year,Fiber,49,68.36,2.0,1,0,0
+C5010,Monthly,DSL,1,30.01,2.0,0,50,1
+C5011,Monthly,DSL,37,36.38,2.0,1,0,0
+C5012,One year,Cable,72,60.07,1.0,0,0,0
+C5013,Monthly,Fiber,5,59.69,2.0,1,50,1
+C5014,Monthly,DSL,31,45.15,0.0,0,0,0
+C5015,One year,Cable,12,42.3,4.0,2,0,0
+C5016,One year,DSL,24,27.44,1.0,1,0,0
+C5017,Monthly,DSL,9,26.94,2.0,0,0,0
+C5018,Two year,Fiber,35,76.51,1.0,2,0,0
+C5019,Monthly,DSL,6,,1.0,0,50,1
+C5020,Two year,Cable,39,58.87,1.0,0,0,0
+C5021,Monthly,Cable,45,43.78,1.0,0,0,0
+C5022,One year,Cable,22,40.56,1.0,0,0,0
+C5023,Monthly,DSL,15,52.36,,1,50,1
+C5024,Monthly,DSL,12,39.63,2.0,0,0,0
+C5025,One year,Cable,32,29.99,0.0,0,0,0
+C5026,Monthly,Cable,6,41.69,1.0,3,0,0
+C5027,Two year,DSL,44,35.63,0.0,0,0,0
+C5028,Two year,DSL,64,47.03,2.0,1,0,0
+C5029,Monthly,Fiber,8,85.52,2.0,1,25,1
+C5030,Monthly,Cable,7,41.5,3.0,0,0,0
+C5031,Monthly,Fiber,6,75.69,3.0,0,25,1
+C5032,Monthly,DSL,22,33.56,,1,25,1
+C5033,Two year,DSL,33,32.72,0.0,1,0,0
+C5034,Monthly,Fiber,19,66.78,1.0,0,0,0
+C5035,Monthly,DSL,22,25.2,2.0,0,0,0
+C5036,One year,Cable,25,42.8,0.0,0,0,0
+C5037,Monthly,Cable,12,47.24,2.0,1,50,1
+C5038,Two year,Fiber,35,73.84,1.0,0,25,1
+C5039,Monthly,Cable,6,38.82,,0,0,0
+C5040,Monthly,Cable,8,61.88,1.0,0,0,0
+C5041,Monthly,DSL,26,32.11,2.0,1,0,0
+C5042,Monthly,Fiber,27,76.63,2.0,0,50,1
+C5043,Monthly,DSL,22,27.2,2.0,0,0,0
+C5044,Two year,DSL,50,25.43,1.0,1,0,0
+C5045,One year,DSL,51,44.24,1.0,3,0,0
+C5046,Monthly,DSL,34,39.75,1.0,3,0,0
+C5047,Monthly,Fiber,20,54.17,3.0,0,25,1
+C5048,Monthly,Cable,15,54.11,1.0,1,0,0
+C5049,Two year,Fiber,22,56.91,1.0,0,0,0
+C5050,Monthly,Fiber,12,73.76,4.0,0,25,1
+C5051,One year,DSL,46,41.43,2.0,0,0,0
+C5052,Monthly,Fiber,4,70.11,3.0,1,50,1
+C5053,Monthly,Fiber,6,67.4,0.0,0,50,1
+C5054,Two year,Cable,28,48.61,0.0,0,0,0
+C5055,One year,DSL,61,34.53,0.0,1,0,0
+C5056,Monthly,Cable,26,43.26,0.0,1,0,0
+C5057,Monthly,Cable,33,53.51,,0,0,0
+C5058,Monthly,Fiber,4,65.11,4.0,0,50,1
+C5059,Monthly,Cable,16,35.91,2.0,0,25,1
+C5060,Monthly,Cable,1,52.54,,2,0,0
+C5061,Two year,DSL,45,49.58,2.0,0,0,0
+C5062,Monthly,Cable,8,58.7,1.0,0,0,0
+C5063,Monthly,Cable,6,48.65,1.0,1,0,0
+C5064,One year,DSL,40,29.01,0.0,0,0,0
+C5065,Monthly,DSL,15,30.84,2.0,0,0,0
+C5066,Monthly,Fiber,5,80.99,1.0,0,0,0
+C5067,One year,Cable,72,56.27,2.0,1,0,0
+C5068,Two year,DSL,33,28.07,1.0,4,0,0
+C5069,Monthly,Fiber,2,72.02,0.0,0,0,0
+C5070,Two year,Cable,25,62.34,1.0,1,0,0
+C5071,Monthly,Cable,6,50.79,2.0,0,25,1
+C5072,Monthly,Cable,13,51.19,4.0,2,50,1
+C5073,Monthly,DSL,12,30.61,0.0,0,0,0
+C5074,Monthly,Fiber,18,56.5,2.0,1,0,0
+C5075,One year,Cable,21,57.35,,2,0,0
+C5076,Monthly,Fiber,3,75.45,,0,0,0
+C5077,Two year,DSL,31,41.13,,3,0,0
+C5078,Monthly,Cable,34,60.55,3.0,0,50,1
+C5079,Monthly,Cable,3,49.58,1.0,0,0,0
+C5080,Monthly,Cable,40,46.92,3.0,1,0,0
+C5081,Two year,Fiber,35,73.82,1.0,1,0,0
+C5082,Two year,DSL,10,25.29,2.0,0,0,0
+C5083,Monthly,Cable,15,34.32,0.0,1,0,0
+C5084,Monthly,DSL,21,32.28,,1,0,0
+C5085,Monthly,Cable,6,45.05,2.0,0,25,1
+C5086,One year,Cable,47,43.03,0.0,0,0,0
+C5087,Monthly,DSL,4,35.99,,1,0,0
+C5088,Monthly,DSL,32,41.09,,1,0,0
+C5089,Monthly,Cable,4,44.97,1.0,1,0,0
+C5090,Monthly,Cable,28,33.84,1.0,2,0,0
+C5091,Two year,DSL,37,21.32,2.0,1,0,0
+C5092,One year,Cable,46,42.74,1.0,0,0,0
+C5093,Monthly,Fiber,1,68.38,2.0,1,25,1
+C5094,One year,Cable,28,50.01,1.0,1,0,0
+C5095,One year,DSL,26,39.18,1.0,0,0,0
+C5096,One year,DSL,30,51.79,1.0,1,0,0
+C5097,Two year,Fiber,29,62.09,,1,0,0
+C5098,Monthly,Cable,9,58.54,2.0,1,0,0
+C5099,One year,DSL,58,33.73,0.0,1,0,0
+C5100,Monthly,DSL,9,36.62,0.0,0,0,0
+C5101,Monthly,Fiber,32,67.56,0.0,0,25,1
+C5102,One year,Fiber,39,79.07,0.0,1,0,0
+C5103,Two year,Fiber,23,77.21,3.0,0,0,0
+C5104,One year,DSL,64,47.48,0.0,0,0,0
+C5105,Monthly,Fiber,12,87.39,2.0,1,25,1
+C5106,Monthly,DSL,72,24.67,1.0,2,0,0
+C5107,Monthly,Cable,25,49.72,5.0,0,50,1
+C5108,Two year,DSL,10,42.93,1.0,1,0,0
+C5109,Monthly,Fiber,23,78.87,0.0,0,0,0
+C5110,Monthly,Cable,10,,1.0,2,0,0
+C5111,Monthly,Cable,9,45.14,2.0,1,25,1
+C5112,Monthly,Cable,6,67.45,2.0,0,25,1
+C5113,Two year,Fiber,72,63.46,1.0,0,0,0
+C5114,One year,Cable,44,58.59,0.0,0,0,0
+C5115,Monthly,Cable,48,47.44,4.0,0,0,0
+C5116,Monthly,DSL,15,33.63,0.0,5,50,1
+C5117,Monthly,Fiber,11,78.07,0.0,1,0,0
+C5118,One year,DSL,35,29.12,0.0,3,0,0
+C5119,Monthly,Fiber,18,77.31,3.0,0,25,1
+C5120,Monthly,Fiber,20,71.67,2.0,0,0,0
+C5121,Monthly,Cable,10,42.43,2.0,0,0,0
+C5122,One year,DSL,22,35.27,2.0,1,0,0
+C5123,One year,DSL,35,37.78,1.0,0,0,0
+C5124,Monthly,DSL,14,41.31,3.0,2,0,0
+C5125,One year,Fiber,63,79.75,0.0,0,0,0
+C5126,Monthly,Cable,10,39.54,2.0,0,0,0
+C5127,Monthly,Fiber,10,64.34,3.0,2,25,1
+C5128,Monthly,Cable,15,44.62,3.0,2,25,1
+C5129,Monthly,Cable,66,39.15,2.0,0,0,0
+C5130,Two year,Fiber,34,86.5,2.0,1,0,0
+C5131,Monthly,Fiber,12,66.84,3.0,0,0,0
+C5132,Monthly,Cable,2,48.13,1.0,0,0,0
+C5133,One year,DSL,47,32.2,0.0,0,0,0
+C5134,Two year,DSL,32,28.35,2.0,2,0,0
+C5135,Two year,Fiber,27,77.92,0.0,1,0,0
+C5136,One year,Fiber,52,71.69,1.0,0,0,0
+C5137,Monthly,Fiber,2,65.02,0.0,0,50,1
+C5138,Two year,Cable,27,47.92,2.0,1,0,0
+C5139,One year,Fiber,30,73.73,1.0,0,0,0
+C5140,Monthly,Fiber,60,72.94,0.0,1,0,0
+C5141,Monthly,Cable,8,57.43,3.0,0,25,1
+C5142,Monthly,Fiber,7,80.75,0.0,1,0,0
+C5143,Two year,DSL,41,31.42,0.0,1,0,0
+C5144,One year,DSL,16,27.49,1.0,1,0,0
+C5145,Two year,Cable,9,46.59,1.0,0,0,0
+C5146,One year,Cable,37,51.45,0.0,1,0,0
+C5147,Monthly,Fiber,10,65.45,0.0,2,0,0
+C5148,One year,Fiber,29,72.9,2.0,0,0,0
+C5149,Monthly,Fiber,23,60.49,2.0,0,0,0
+C5150,Monthly,Fiber,2,70.03,1.0,1,50,1
+C5151,Monthly,Cable,10,52.99,1.0,0,0,0
+C5152,Monthly,Fiber,21,63.51,1.0,1,25,1
+C5153,Monthly,Fiber,6,,,1,0,0
+C5154,One year,DSL,46,48.58,1.0,0,0,0
+C5155,One year,Cable,6,25.56,1.0,0,0,0
+C5156,Monthly,Cable,15,43.88,0.0,0,0,0
+C5157,One year,DSL,45,33.73,0.0,1,0,0
+C5158,Monthly,Fiber,10,76.42,1.0,0,50,1
+C5159,One year,Cable,7,42.09,0.0,0,0,0
+C5160,Monthly,Fiber,31,71.54,1.0,0,0,0
+C5161,One year,Cable,33,61.68,2.0,0,0,0
+C5162,Monthly,DSL,24,37.6,3.0,1,0,0
+C5163,One year,Cable,49,45.75,1.0,0,0,0
+C5164,One year,Fiber,22,65.52,1.0,0,0,0
+C5165,Monthly,Cable,12,52.16,2.0,0,0,0
+C5166,Monthly,DSL,15,38.85,3.0,0,50,1
+C5167,Two year,DSL,49,38.26,1.0,0,0,0
+C5168,Monthly,Cable,2,50.31,1.0,3,50,1
+C5169,Monthly,Fiber,5,52.75,5.0,2,25,1
+C5170,Monthly,DSL,25,28.48,2.0,0,0,0
+C5171,Monthly,Fiber,17,67.63,1.0,0,0,0
+C5172,Monthly,Cable,21,51.48,1.0,1,0,0
+C5173,One year,DSL,52,39.48,2.0,1,0,0
+C5174,One year,Fiber,41,65.05,2.0,2,0,0
+C5175,One year,Fiber,11,75.79,0.0,0,0,0
+C5176,Two year,Fiber,39,82.71,2.0,0,0,0
+C5177,One year,Cable,23,54.19,1.0,0,0,0
+C5178,Monthly,Cable,11,56.44,1.0,1,50,1
+C5179,One year,Fiber,36,66.72,0.0,0,0,0
+C5180,Monthly,Fiber,29,62.05,1.0,0,0,0
+C5181,One year,Cable,72,53.98,0.0,0,0,0
+C5182,Monthly,Cable,22,53.16,1.0,0,0,0
+C5183,Monthly,Cable,15,58.57,0.0,0,0,0
+C5184,Two year,DSL,49,32.32,,0,0,0
+C5185,One year,Fiber,37,61.72,1.0,2,0,0
+C5186,One year,Cable,51,41.81,0.0,1,0,0
+C5187,One year,Cable,56,51.83,0.0,0,0,0
+C5188,One year,Cable,24,33.96,2.0,1,0,0
+C5189,Monthly,Fiber,23,80.34,3.0,2,0,0
+C5190,One year,Fiber,25,66.36,0.0,1,0,0
+C5191,Monthly,Cable,22,49.66,2.0,0,0,0
+C5192,One year,DSL,24,,0.0,0,0,0
+C5193,Two year,Cable,10,62.29,1.0,1,0,0
+C5194,One year,Cable,31,39.01,2.0,0,0,0
+C5195,Two year,Fiber,28,75.43,1.0,0,0,0
+C5196,Monthly,DSL,15,38.04,2.0,1,0,0
+C5197,Two year,Cable,22,59.19,2.0,0,0,0
+C5198,Monthly,Fiber,11,76.6,1.0,0,25,1
+C5199,Two year,Cable,36,41.2,0.0,0,0,0
+C5200,Monthly,Cable,14,36.59,1.0,1,50,1
+C5201,Monthly,Cable,16,32.18,1.0,1,25,1
+C5202,One year,Cable,24,46.99,2.0,2,0,0
+C5203,Monthly,Cable,18,53.38,0.0,0,0,0
+C5204,Monthly,DSL,9,35.74,1.0,0,0,0
+C5205,Two year,Fiber,17,66.2,,0,0,0
+C5206,Monthly,Cable,3,53.51,0.0,2,0,0
+C5207,One year,DSL,18,22.93,3.0,0,0,0
+C5208,Monthly,Fiber,2,79.63,1.0,0,0,0
+C5209,Monthly,Cable,1,61.38,0.0,1,0,0
+C5210,Monthly,Fiber,23,79.31,3.0,1,25,1
+C5211,Monthly,DSL,13,40.34,1.0,1,0,0
+C5212,Monthly,Cable,17,63.63,3.0,2,25,1
+C5213,Two year,DSL,52,22.94,2.0,0,0,0
+C5214,Monthly,DSL,27,26.0,2.0,1,0,0
+C5215,Monthly,Cable,7,49.69,1.0,1,0,0
+C5216,Monthly,DSL,6,34.52,1.0,0,0,0
+C5217,Monthly,Fiber,63,66.8,1.0,0,0,0
+C5218,Two year,Cable,54,53.66,2.0,0,0,0
+C5219,Monthly,Cable,7,46.92,3.0,0,25,1
+C5220,Two year,Cable,65,62.73,2.0,0,0,0
+C5221,Monthly,DSL,2,35.06,2.0,0,0,0
+C5222,Monthly,Cable,16,30.27,2.0,1,0,0
+C5223,Monthly,Cable,56,46.05,1.0,1,0,0
+C5224,Monthly,Cable,3,43.67,,0,0,0
+C5225,One year,Cable,22,37.61,0.0,0,0,0
+C5226,Monthly,Fiber,8,77.24,2.0,0,0,0
+C5227,Monthly,Fiber,3,61.42,1.0,1,0,0
+C5228,Monthly,Fiber,8,54.29,0.0,0,0,0
+C5229,Two year,Cable,11,46.07,2.0,0,0,0
+C5230,One year,Fiber,25,84.29,2.0,2,0,0
+C5231,Monthly,Fiber,3,69.82,2.0,0,0,0
+C5232,Monthly,Fiber,23,84.9,0.0,0,0,0
+C5233,One year,DSL,25,39.93,2.0,1,0,0
+C5234,Two year,Cable,69,64.57,2.0,0,0,0
+C5235,Monthly,Cable,2,55.11,2.0,1,0,0
+C5236,Monthly,Fiber,24,74.51,3.0,0,50,1
+C5237,Monthly,DSL,32,10.35,1.0,0,0,0
+C5238,Monthly,Fiber,3,58.14,2.0,2,0,0
+C5239,Monthly,Cable,13,38.02,4.0,2,50,1
+C5240,Monthly,Fiber,38,66.89,0.0,0,0,0
+C5241,Monthly,DSL,38,42.14,2.0,2,50,1
+C5242,Monthly,Cable,8,55.31,3.0,2,0,1
+C5243,One year,Fiber,32,74.2,2.0,0,0,0
+C5244,One year,DSL,35,18.48,1.0,0,0,0
+C5245,Monthly,Cable,7,40.86,0.0,2,0,0
+C5246,Monthly,Fiber,1,67.56,0.0,1,0,0
+C5247,Monthly,Fiber,4,73.28,3.0,0,50,1
+C5248,Two year,Fiber,35,70.34,,1,0,0
+C5249,Two year,Cable,42,41.68,,0,0,0
+C5250,Monthly,Fiber,9,57.04,1.0,1,50,1
+C5251,Two year,DSL,36,42.07,2.0,0,0,0
+C5252,Two year,Cable,38,40.87,4.0,0,0,0
+C5253,Monthly,Fiber,10,67.66,2.0,0,0,0
+C5254,One year,DSL,37,34.12,0.0,1,0,0
+C5255,Monthly,Fiber,7,72.85,1.0,0,0,0
+C5256,Monthly,Fiber,34,62.91,2.0,0,0,0
+C5257,One year,Cable,23,39.25,1.0,0,0,0
+C5258,Monthly,Fiber,15,67.46,3.0,0,0,0
+C5259,One year,Fiber,21,61.9,2.0,1,0,0
+C5260,Two year,Cable,18,50.3,0.0,1,0,0
+C5261,Two year,Fiber,38,56.7,0.0,0,0,0
+C5262,Monthly,Cable,7,45.82,1.0,0,0,0
+C5263,Monthly,Fiber,5,58.73,0.0,0,0,0
+C5264,Two year,Fiber,36,86.77,1.0,0,0,0
+C5265,Two year,Fiber,44,54.34,1.0,0,0,0
+C5266,Two year,Fiber,30,64.82,1.0,1,0,0
+C5267,One year,Fiber,39,66.44,0.0,0,0,0
+C5268,One year,DSL,51,29.48,1.0,1,0,0
+C5269,Monthly,DSL,10,23.61,2.0,0,0,0
+C5270,Monthly,DSL,25,26.27,1.0,0,0,0
+C5271,Monthly,Cable,12,47.61,1.0,0,0,0
+C5272,One year,Fiber,45,81.34,1.0,1,0,0
+C5273,Monthly,Cable,8,59.97,4.0,1,50,1
+C5274,One year,Fiber,13,84.26,2.0,1,0,0
+C5275,Monthly,DSL,1,30.44,0.0,1,50,1
+C5276,Monthly,DSL,2,36.32,2.0,0,25,1
+C5277,Two year,Cable,45,60.7,2.0,1,0,0
+C5278,Monthly,Fiber,12,74.62,1.0,1,0,0
+C5279,Monthly,Fiber,6,72.05,2.0,1,0,0
+C5280,Monthly,Cable,3,51.09,1.0,1,25,1
+C5281,Two year,Cable,32,57.26,1.0,0,0,0
+C5282,Monthly,Fiber,21,65.91,0.0,0,0,1
+C5283,Monthly,Cable,6,52.86,4.0,0,50,1
+C5284,Monthly,Cable,3,43.66,,1,25,1
+C5285,One year,Fiber,34,76.49,0.0,1,0,0
+C5286,Monthly,DSL,5,39.89,0.0,1,0,0
+C5287,Monthly,Fiber,35,70.09,0.0,1,0,0
+C5288,Monthly,Fiber,18,59.32,2.0,0,25,1
+C5289,Monthly,DSL,8,34.19,1.0,0,0,0
+C5290,One year,Fiber,39,83.39,2.0,1,0,0
+C5291,Monthly,DSL,22,30.57,3.0,0,0,0
+C5292,Two year,DSL,40,37.72,1.0,0,0,0
+C5293,Two year,DSL,25,20.65,1.0,1,0,0
+C5294,Two year,Fiber,34,61.22,1.0,0,0,0
+C5295,One year,DSL,72,34.59,2.0,0,0,0
+C5296,Monthly,Cable,23,57.22,0.0,0,0,0
+C5297,Monthly,Cable,8,56.58,1.0,1,25,1
+C5298,Monthly,DSL,21,29.9,0.0,1,0,0
+C5299,Monthly,Fiber,13,85.31,1.0,1,25,1
+C5300,Monthly,DSL,20,12.04,,0,0,0
+C5301,One year,Fiber,23,57.46,2.0,1,0,0
+C5302,Monthly,Cable,6,58.55,0.0,0,0,0
+C5303,Monthly,Fiber,24,,1.0,0,0,0
+C5304,Monthly,Fiber,6,83.98,2.0,0,0,1
+C5305,One year,Fiber,23,62.58,6.0,0,25,1
+C5306,Monthly,Fiber,11,58.18,1.0,0,0,0
+C5307,Monthly,Fiber,27,57.59,2.0,1,0,0
+C5308,One year,DSL,68,26.75,0.0,0,0,0
+C5309,Monthly,DSL,9,38.23,1.0,0,0,0
+C5310,Monthly,Cable,6,46.39,2.0,1,0,0
+C5311,One year,DSL,46,31.39,0.0,1,0,0
+C5312,Monthly,Cable,12,54.74,4.0,1,50,1
+C5313,Two year,Fiber,35,67.86,0.0,0,0,0
+C5314,Monthly,Cable,5,51.03,2.0,0,0,0
+C5315,One year,DSL,34,46.76,1.0,0,0,0
+C5316,Monthly,DSL,10,28.82,0.0,1,0,0
+C5317,Monthly,Cable,4,50.4,1.0,1,0,0
+C5318,One year,Fiber,18,63.26,4.0,0,0,0
+C5319,Monthly,Fiber,37,75.66,0.0,0,0,0
+C5320,Monthly,Fiber,12,59.97,2.0,1,0,0
+C5321,Monthly,Cable,6,41.9,2.0,1,0,0
+C5322,Monthly,Fiber,9,75.04,0.0,0,0,0
+C5323,Monthly,Cable,8,32.91,0.0,0,0,0
+C5324,One year,Fiber,58,84.64,1.0,2,0,0
+C5325,Two year,DSL,49,39.76,1.0,0,0,0
+C5326,Monthly,Cable,14,48.15,1.0,1,50,1
+C5327,Monthly,DSL,7,31.69,1.0,0,0,0
+C5328,One year,DSL,26,38.83,1.0,1,0,0
+C5329,Monthly,Cable,7,52.97,1.0,1,0,0
+C5330,Monthly,Cable,15,41.45,1.0,0,0,0
+C5331,Monthly,DSL,21,35.8,4.0,1,50,1
+C5332,Monthly,Fiber,24,62.55,0.0,1,0,0
+C5333,Monthly,Cable,8,45.41,2.0,0,0,0
+C5334,One year,DSL,13,34.48,0.0,1,0,0
+C5335,One year,Fiber,19,70.29,2.0,1,0,0
+C5336,One year,Fiber,10,67.18,1.0,2,0,0
+C5337,Two year,Cable,19,48.91,,0,0,0
+C5338,Monthly,DSL,48,31.29,0.0,1,0,0
+C5339,One year,Cable,24,47.11,1.0,0,0,0
+C5340,Monthly,Fiber,17,82.51,1.0,0,0,0
+C5341,Monthly,Cable,7,61.45,1.0,1,0,0
+C5342,Two year,Cable,15,42.39,0.0,1,0,0
+C5343,One year,DSL,51,16.89,4.0,1,0,0
+C5344,Two year,DSL,65,41.42,1.0,0,0,0
+C5345,Two year,Fiber,49,85.03,3.0,1,0,0
+C5346,Two year,DSL,15,32.97,3.0,0,0,0
+C5347,Monthly,Fiber,6,73.0,0.0,1,0,0
+C5348,Monthly,Fiber,6,70.11,2.0,0,0,0
+C5349,Monthly,Cable,16,,0.0,0,0,0
+C5350,Monthly,DSL,14,30.76,1.0,0,0,0
+C5351,One year,Cable,24,49.81,1.0,1,0,0
+C5352,Monthly,Fiber,10,68.02,1.0,0,25,1
+C5353,Monthly,DSL,8,32.67,0.0,0,0,0
+C5354,One year,DSL,23,36.38,3.0,0,0,0
+C5355,Monthly,DSL,1,23.63,1.0,0,0,0
+C5356,One year,Fiber,26,79.09,1.0,0,0,0
+C5357,Monthly,Fiber,14,70.82,2.0,2,25,1
+C5358,Monthly,Cable,7,51.67,2.0,1,0,0
+C5359,One year,DSL,29,29.23,0.0,0,0,0
+C5360,One year,Fiber,35,53.44,2.0,1,0,0
+C5361,Monthly,Cable,14,49.07,1.0,0,0,0
+C5362,Monthly,Fiber,6,66.12,1.0,1,0,0
+C5363,Two year,Cable,35,30.08,4.0,0,0,0
+C5364,Monthly,DSL,24,44.45,0.0,1,0,0
+C5365,Monthly,DSL,8,,,0,0,0
+C5366,Monthly,DSL,9,32.53,1.0,0,0,0
+C5367,Monthly,Cable,17,53.82,1.0,0,0,0
+C5368,Two year,Fiber,16,82.1,3.0,0,0,0
+C5369,Monthly,Cable,5,55.05,2.0,1,0,0
+C5370,Two year,DSL,18,11.48,1.0,1,0,0
+C5371,Monthly,Fiber,5,80.02,0.0,0,0,0
+C5372,Monthly,Cable,14,34.74,1.0,2,0,0
+C5373,One year,Cable,11,46.01,1.0,2,0,0
+C5374,Monthly,Fiber,9,82.71,1.0,0,0,0
+C5375,Monthly,Fiber,2,63.09,1.0,0,0,0
+C5376,Monthly,DSL,4,22.4,0.0,1,0,0
+C5377,Monthly,Fiber,2,68.73,2.0,1,0,0
+C5378,Monthly,DSL,23,32.24,0.0,0,0,0
+C5379,Monthly,DSL,13,17.1,0.0,1,0,0
+C5380,Two year,Cable,36,61.61,1.0,0,0,0
+C5381,Monthly,Cable,4,49.26,1.0,1,0,0
+C5382,Monthly,DSL,23,33.19,1.0,3,50,1
+C5383,One year,Fiber,29,69.99,0.0,1,0,0
+C5384,Two year,DSL,7,35.37,2.0,3,0,0
+C5385,Monthly,Cable,21,60.44,0.0,1,0,0
+C5386,Monthly,Fiber,12,67.78,1.0,0,0,0
+C5387,One year,Fiber,21,64.37,1.0,0,0,0
+C5388,One year,Cable,33,53.25,0.0,2,0,0
+C5389,One year,Fiber,52,71.77,2.0,1,0,0
+C5390,Monthly,Fiber,2,75.0,1.0,0,50,1
+C5391,Monthly,DSL,11,27.35,2.0,1,0,0
+C5392,One year,Fiber,16,73.31,1.0,1,0,0
+C5393,One year,Cable,15,54.17,1.0,0,50,1
+C5394,Two year,Cable,42,41.11,2.0,0,0,0
+C5395,One year,Fiber,55,73.78,0.0,0,0,0
+C5396,Monthly,Cable,18,49.25,0.0,1,0,0
+C5397,Monthly,Cable,6,61.09,2.0,1,25,1
+C5398,Two year,Cable,69,63.18,1.0,2,0,0
+C5399,One year,Cable,72,52.17,1.0,1,0,0
+C5400,One year,Fiber,66,60.29,4.0,3,0,0
+C5401,One year,Fiber,51,69.19,1.0,1,0,0
+C5402,Monthly,Cable,25,42.28,1.0,2,0,0
+C5403,Monthly,Cable,67,42.85,0.0,1,0,0
+C5404,One year,DSL,22,44.7,2.0,0,0,0
+C5405,Monthly,Cable,2,,1.0,0,0,0
+C5406,One year,Fiber,21,66.95,1.0,0,0,0
+C5407,Two year,DSL,32,25.8,2.0,0,0,0
+C5408,Two year,Cable,28,51.08,0.0,0,0,0
+C5409,Monthly,DSL,1,45.38,0.0,1,0,0
+C5410,Monthly,Fiber,15,,1.0,0,0,0
+C5411,Two year,Fiber,31,,2.0,0,0,0
+C5412,Monthly,Fiber,2,71.49,1.0,0,0,0
+C5413,Two year,DSL,25,45.55,2.0,0,0,0
+C5414,Monthly,DSL,32,41.56,,1,0,0
+C5415,Monthly,Cable,4,51.04,0.0,0,0,0
+C5416,Monthly,DSL,17,17.66,2.0,1,0,0
+C5417,Two year,Fiber,7,75.33,0.0,2,0,0
+C5418,Two year,DSL,20,36.24,1.0,1,0,0
+C5419,Monthly,DSL,1,34.41,5.0,1,50,1
+C5420,One year,DSL,43,43.96,2.0,0,0,0
+C5421,One year,Fiber,32,63.34,2.0,0,0,0
+C5422,Monthly,DSL,11,37.23,0.0,1,0,0
+C5423,Two year,Cable,20,50.81,1.0,2,0,0
+C5424,One year,DSL,27,23.03,1.0,1,0,0
+C5425,Two year,Fiber,50,68.08,0.0,0,0,0
+C5426,Monthly,DSL,12,35.8,2.0,1,0,0
+C5427,Monthly,DSL,4,43.63,,0,50,1
+C5428,Monthly,Fiber,5,74.16,3.0,1,25,1
+C5429,One year,Cable,67,49.64,3.0,0,0,0
+C5430,One year,DSL,38,40.92,0.0,2,0,0
+C5431,Monthly,Fiber,17,52.78,0.0,2,50,1
+C5432,Monthly,Cable,10,46.33,1.0,1,0,0
+C5433,Monthly,Cable,13,43.48,1.0,2,0,0
+C5434,Monthly,Fiber,4,73.91,2.0,1,50,1
+C5435,Two year,Cable,41,63.88,1.0,0,0,0
+C5436,Monthly,Fiber,6,75.64,1.0,1,0,0
+C5437,Monthly,Cable,4,57.76,2.0,0,25,1
+C5438,Monthly,DSL,2,41.5,1.0,1,0,0
+C5439,Monthly,Cable,12,62.91,0.0,0,0,0
+C5440,Two year,Fiber,59,60.77,1.0,0,0,0
+C5441,Monthly,DSL,10,38.73,1.0,0,0,0
+C5442,Two year,Cable,29,42.96,1.0,0,0,0
+C5443,One year,Cable,9,45.9,2.0,0,0,0
+C5444,Two year,Fiber,34,75.61,1.0,0,0,0
+C5445,Monthly,Cable,3,56.71,2.0,1,0,0
+C5446,Two year,DSL,23,34.01,1.0,0,0,0
+C5447,One year,Fiber,27,78.75,2.0,0,0,0
+C5448,One year,Fiber,37,69.8,1.0,0,0,0
+C5449,One year,Cable,34,48.92,1.0,1,0,0
+C5450,One year,DSL,23,35.18,0.0,0,0,0
+C5451,Monthly,Fiber,25,70.51,1.0,0,25,1
+C5452,One year,Cable,34,59.21,3.0,1,0,1
+C5453,Monthly,Fiber,45,78.49,,0,0,0
+C5454,Monthly,DSL,3,31.74,0.0,2,0,0
+C5455,One year,Fiber,39,68.45,1.0,0,0,0
+C5456,Monthly,Cable,6,46.06,2.0,1,0,0
+C5457,Two year,Fiber,72,74.29,3.0,0,0,0
+C5458,Monthly,DSL,14,37.74,3.0,1,25,1
+C5459,Two year,DSL,31,38.84,2.0,1,0,0
+C5460,Two year,Cable,40,41.1,2.0,0,0,0
+C5461,Two year,Fiber,39,72.22,1.0,0,0,0
+C5462,Two year,Fiber,22,65.1,2.0,1,0,0
+C5463,Monthly,Fiber,17,61.6,4.0,1,25,1
+C5464,Monthly,DSL,61,35.28,0.0,0,0,0
+C5465,Monthly,Cable,3,47.28,4.0,0,25,1
+C5466,Monthly,DSL,8,38.88,1.0,0,0,0
+C5467,Monthly,DSL,6,38.72,1.0,1,0,0
+C5468,Monthly,DSL,7,34.72,1.0,0,0,0
+C5469,Monthly,Cable,23,54.18,2.0,0,0,0
+C5470,Two year,Fiber,25,72.33,1.0,0,0,0
+C5471,Monthly,Cable,7,49.46,,1,0,1
+C5472,One year,Cable,26,43.5,0.0,0,0,0
+C5473,Monthly,Fiber,7,77.82,1.0,1,25,1
+C5474,One year,Cable,48,57.31,1.0,3,0,0
+C5475,Two year,Cable,39,58.27,1.0,2,0,0
+C5476,Monthly,Fiber,23,62.17,0.0,0,0,0
+C5477,Monthly,DSL,12,27.17,0.0,0,0,0
+C5478,Monthly,Fiber,2,71.66,1.0,0,0,0
+C5479,Monthly,DSL,3,,3.0,1,50,1
+C5480,Monthly,Cable,18,50.26,1.0,0,0,0
+C5481,Monthly,DSL,8,43.9,0.0,0,0,0
+C5482,Monthly,Cable,4,41.95,0.0,0,0,0
+C5483,One year,DSL,10,39.54,1.0,0,0,0
+C5484,Monthly,DSL,26,,1.0,0,0,0
+C5485,Monthly,Cable,3,43.6,2.0,0,0,0
+C5486,Two year,Cable,53,41.53,1.0,1,0,0
+C5487,Monthly,Fiber,12,74.85,0.0,1,50,1
+C5488,Monthly,DSL,18,30.23,1.0,0,0,0
+C5489,Monthly,Cable,33,50.07,1.0,0,0,0
+C5490,Two year,DSL,43,41.96,2.0,0,0,0
+C5491,One year,Cable,9,45.16,1.0,2,0,0
+C5492,One year,DSL,31,42.34,,1,0,0
+C5493,Two year,Fiber,28,62.5,0.0,1,0,0
+C5494,Monthly,Cable,6,60.44,0.0,0,0,0
+C5495,Two year,Cable,44,42.23,1.0,0,0,0
+C5496,Monthly,DSL,16,25.57,3.0,1,0,0
+C5497,Monthly,Fiber,48,73.33,1.0,0,0,0
+C5498,One year,DSL,62,46.03,1.0,2,0,0
+C5499,One year,Cable,40,35.8,1.0,0,0,0
+C5500,Monthly,Fiber,19,77.9,0.0,0,0,0
+C5501,Monthly,Fiber,10,79.41,2.0,0,25,1
+C5502,Monthly,Cable,16,52.87,3.0,0,50,1
+C5503,Monthly,DSL,4,24.01,0.0,0,0,0
+C5504,Two year,Fiber,60,61.87,0.0,0,0,0
+C5505,Two year,DSL,12,38.81,0.0,1,0,0
+C5506,One year,DSL,13,17.34,3.0,1,0,0
+C5507,One year,Cable,44,58.76,0.0,2,0,0
+C5508,Two year,Fiber,15,84.03,3.0,0,0,0
+C5509,Monthly,DSL,28,24.48,0.0,0,0,0
+C5510,Two year,DSL,56,25.68,4.0,1,0,0
+C5511,Monthly,Fiber,9,75.59,2.0,1,50,1
+C5512,Monthly,Cable,14,44.36,1.0,0,0,0
+C5513,Monthly,DSL,1,40.35,0.0,1,0,0
+C5514,One year,DSL,43,31.34,0.0,1,0,0
+C5515,One year,Fiber,38,65.88,0.0,1,0,0
+C5516,One year,DSL,23,33.95,0.0,0,0,0
+C5517,Monthly,DSL,22,40.29,1.0,2,0,0
+C5518,One year,Cable,42,54.87,1.0,0,0,0
+C5519,Two year,Fiber,15,69.53,0.0,2,0,0
+C5520,One year,Cable,56,61.15,1.0,1,0,0
+C5521,Two year,DSL,44,47.34,2.0,2,0,0
+C5522,Monthly,Fiber,3,76.39,2.0,1,0,1
+C5523,Two year,Fiber,12,58.83,2.0,1,0,0
+C5524,Monthly,DSL,40,29.76,5.0,1,0,0
+C5525,Two year,Fiber,62,68.34,0.0,2,0,0
+C5526,Monthly,Cable,38,54.14,0.0,1,0,0
+C5527,Two year,Cable,38,60.63,1.0,2,0,0
+C5528,Monthly,Cable,17,45.13,0.0,0,0,0
+C5529,One year,Cable,57,60.04,2.0,1,25,1
+C5530,Two year,Fiber,58,60.42,3.0,1,0,0
+C5531,One year,Fiber,25,72.57,2.0,2,0,0
+C5532,One year,Cable,29,46.51,1.0,1,0,0
+C5533,Two year,DSL,46,32.93,1.0,2,0,0
+C5534,Monthly,Cable,8,59.96,1.0,1,0,0
+C5535,Monthly,Cable,23,46.98,3.0,0,0,0
+C5536,One year,DSL,72,35.77,1.0,0,0,0
+C5537,Two year,DSL,42,48.93,3.0,1,0,0
+C5538,One year,DSL,46,37.14,3.0,1,0,0
+C5539,Monthly,Fiber,8,58.95,0.0,1,0,0
+C5540,Monthly,Fiber,11,,0.0,0,0,0
+C5541,Monthly,DSL,19,31.1,1.0,0,0,0
+C5542,Monthly,DSL,3,36.94,1.0,3,0,0
+C5543,Monthly,DSL,16,37.28,2.0,2,50,1
+C5544,One year,DSL,28,21.29,2.0,1,0,0
+C5545,Monthly,Fiber,11,60.88,0.0,0,25,1
+C5546,Two year,DSL,49,24.65,2.0,1,0,0
+C5547,Monthly,Cable,14,49.81,1.0,0,0,0
+C5548,Monthly,Cable,2,53.03,1.0,0,50,1
+C5549,Monthly,DSL,8,33.29,2.0,1,0,0
+C5550,Two year,DSL,72,39.01,2.0,0,0,0
+C5551,Monthly,Fiber,9,68.47,1.0,0,0,0
+C5552,Monthly,Cable,23,50.66,1.0,1,25,1
+C5553,Two year,Cable,26,61.72,,1,0,0
+C5554,Monthly,DSL,5,41.3,0.0,0,50,1
+C5555,Two year,Cable,26,45.7,0.0,0,0,0
+C5556,Monthly,Cable,1,47.31,1.0,1,50,1
+C5557,Two year,DSL,68,44.2,1.0,3,0,0
+C5558,Monthly,Cable,1,49.76,1.0,1,0,0
+C5559,Monthly,Fiber,15,64.54,1.0,0,0,0
+C5560,One year,DSL,36,38.64,0.0,1,0,0
+C5561,Two year,Fiber,24,59.91,0.0,0,0,0
+C5562,Two year,Cable,72,51.85,3.0,1,0,0
+C5563,One year,Fiber,38,66.08,2.0,1,0,0
+C5564,Two year,Fiber,46,72.82,1.0,1,0,0
+C5565,Two year,DSL,36,52.83,2.0,1,0,0
+C5566,One year,Fiber,20,72.13,2.0,1,50,1
+C5567,Monthly,DSL,12,26.6,2.0,3,25,1
+C5568,Two year,Cable,32,36.4,1.0,0,0,0
+C5569,Monthly,Fiber,11,,1.0,2,25,1
+C5570,Monthly,Cable,13,47.86,0.0,0,0,0
+C5571,Monthly,Fiber,8,59.22,2.0,0,0,0
+C5572,Monthly,Fiber,10,65.59,1.0,1,50,1
+C5573,Monthly,DSL,25,34.94,1.0,0,0,0
+C5574,Monthly,Cable,12,40.93,1.0,0,0,0
+C5575,One year,DSL,18,33.68,2.0,0,0,0
+C5576,One year,Cable,42,53.81,3.0,0,0,0
+C5577,Two year,Fiber,26,64.24,,0,0,0
+C5578,Two year,DSL,29,45.69,2.0,1,0,0
+C5579,Two year,Cable,68,42.87,2.0,1,0,0
+C5580,One year,Cable,30,40.96,2.0,0,0,0
+C5581,One year,Cable,49,58.68,0.0,1,0,0
+C5582,One year,Fiber,52,66.52,,0,50,1
+C5583,Monthly,Cable,6,44.17,,2,0,0
+C5584,Monthly,Fiber,4,62.49,1.0,0,0,0
+C5585,One year,DSL,33,38.44,2.0,1,0,0
+C5586,Monthly,Cable,9,44.68,1.0,0,25,1
+C5587,One year,DSL,62,31.03,4.0,0,0,0
+C5588,Monthly,Fiber,16,55.35,0.0,0,0,0
+C5589,Monthly,Fiber,36,58.71,0.0,0,0,0
+C5590,One year,DSL,35,31.64,2.0,2,0,0
+C5591,Monthly,Cable,6,38.44,0.0,0,0,0
+C5592,Monthly,DSL,40,30.93,3.0,1,0,0
+C5593,Monthly,Fiber,8,78.53,,0,0,0
+C5594,Monthly,Fiber,4,70.7,2.0,1,25,1
+C5595,Monthly,Fiber,12,78.5,2.0,2,25,1
+C5596,One year,Cable,21,41.95,3.0,1,0,0
+C5597,Monthly,DSL,4,39.63,0.0,1,0,0
+C5598,Monthly,Cable,7,46.28,2.0,0,25,1
+C5599,One year,Fiber,31,75.89,2.0,0,0,0
+C5600,Two year,Cable,67,40.8,0.0,0,0,0
+C5601,Monthly,DSL,5,35.74,0.0,0,25,1
+C5602,Monthly,Cable,13,57.53,2.0,1,50,1
+C5603,Monthly,DSL,6,36.35,0.0,0,0,0
+C5604,Monthly,DSL,11,37.06,0.0,1,25,1
+C5605,Monthly,Fiber,7,67.49,2.0,3,0,1
+C5606,Monthly,Cable,17,30.6,0.0,1,0,0
+C5607,Monthly,Fiber,5,,2.0,0,25,1
+C5608,Monthly,Fiber,7,63.75,0.0,2,0,0
+C5609,Monthly,Fiber,23,77.22,2.0,0,0,0
+C5610,One year,DSL,13,35.84,2.0,1,0,0
+C5611,Monthly,Fiber,14,61.69,2.0,2,0,0
+C5612,Monthly,DSL,9,42.33,0.0,1,0,0
+C5613,Monthly,DSL,1,38.12,0.0,0,0,0
+C5614,Monthly,Cable,31,36.77,1.0,1,50,1
+C5615,Monthly,DSL,5,45.44,,1,0,0
+C5616,Monthly,Fiber,31,73.11,1.0,0,0,0
+C5617,Two year,DSL,56,57.53,1.0,0,0,0
+C5618,One year,DSL,52,43.46,1.0,3,0,0
+C5619,Monthly,Fiber,9,57.23,0.0,1,0,0
+C5620,Monthly,Fiber,16,79.18,1.0,0,0,0
+C5621,Monthly,Fiber,20,71.69,2.0,1,0,0
+C5622,Monthly,Fiber,2,,,0,0,0
+C5623,Monthly,Fiber,31,72.46,1.0,1,0,0
+C5624,One year,Fiber,37,75.12,2.0,1,0,0
+C5625,Monthly,Fiber,24,67.02,3.0,1,50,1
+C5626,Monthly,Fiber,9,62.36,5.0,2,50,1
+C5627,One year,Fiber,52,74.92,2.0,0,0,0
+C5628,One year,DSL,29,37.85,1.0,0,0,0
+C5629,Monthly,Cable,17,40.31,1.0,0,0,0
+C5630,Two year,Cable,44,60.43,1.0,1,0,0
+C5631,Monthly,Cable,1,47.67,0.0,0,0,0
+C5632,Monthly,Fiber,26,85.16,1.0,2,0,0
+C5633,One year,DSL,20,46.85,3.0,0,0,0
+C5634,One year,DSL,13,33.68,1.0,0,0,0
+C5635,Two year,Cable,26,56.44,0.0,1,0,0
+C5636,Two year,Cable,41,41.55,3.0,0,0,0
+C5637,One year,Fiber,49,71.37,0.0,0,0,0
+C5638,One year,DSL,24,19.62,0.0,1,0,0
+C5639,One year,Fiber,20,,0.0,0,0,0
+C5640,Monthly,Fiber,15,69.33,1.0,0,0,0
+C5641,One year,DSL,34,39.85,,2,0,0
+C5642,Monthly,Fiber,6,76.85,0.0,1,50,1
+C5643,Monthly,Fiber,3,79.17,1.0,0,0,0
+C5644,Monthly,DSL,13,43.15,1.0,0,0,0
+C5645,Monthly,Fiber,6,66.06,2.0,0,25,1
+C5646,Two year,DSL,49,34.06,2.0,2,0,0
+C5647,One year,Cable,45,44.67,0.0,1,0,0
+C5648,One year,DSL,17,35.1,2.0,1,0,0
+C5649,Monthly,Cable,25,35.33,2.0,0,0,0
+C5650,Monthly,DSL,3,28.21,1.0,0,0,0
+C5651,Monthly,Cable,8,61.31,1.0,1,0,0
+C5652,One year,Cable,43,51.18,1.0,2,0,0
+C5653,Two year,Cable,68,44.28,0.0,0,0,0
+C5654,One year,Cable,72,55.36,4.0,1,0,0
+C5655,Two year,Fiber,57,72.08,0.0,1,0,0
+C5656,Monthly,Fiber,40,69.37,1.0,1,50,1
+C5657,One year,DSL,43,31.77,0.0,0,0,0
+C5658,Monthly,Fiber,11,61.51,0.0,1,0,0
+C5659,Monthly,Fiber,38,69.54,1.0,2,0,0
+C5660,Monthly,Fiber,10,70.73,0.0,0,0,0
+C5661,Monthly,Cable,10,50.02,2.0,1,0,0
+C5662,Monthly,Fiber,16,81.92,1.0,1,25,1
+C5663,Monthly,Cable,13,49.97,1.0,0,0,0
+C5664,Monthly,Cable,42,52.42,2.0,0,0,0
+C5665,One year,Cable,72,60.24,1.0,0,0,0
+C5666,Monthly,Cable,19,56.75,1.0,0,0,0
+C5667,Monthly,Fiber,17,53.29,0.0,2,50,1
+C5668,Monthly,Cable,5,49.24,1.0,0,0,0
+C5669,Monthly,Fiber,37,61.48,1.0,2,0,1
+C5670,Two year,Cable,72,43.55,1.0,0,0,0
+C5671,Two year,DSL,13,,2.0,0,0,0
+C5672,Monthly,DSL,2,47.94,1.0,1,0,0
+C5673,Two year,Cable,25,53.37,2.0,0,0,0
+C5674,Two year,Cable,34,30.84,2.0,0,0,0
+C5675,Monthly,Fiber,52,65.91,1.0,1,0,0
+C5676,Monthly,Cable,8,47.25,0.0,0,0,0
+C5677,One year,DSL,37,30.84,2.0,0,0,0
+C5678,Monthly,Cable,16,62.93,1.0,0,0,0
+C5679,Two year,Cable,40,53.71,3.0,0,0,0
+C5680,Monthly,Fiber,20,75.41,1.0,1,25,1
+C5681,One year,Fiber,40,70.39,0.0,2,0,0
+C5682,One year,Cable,20,57.15,1.0,0,0,0
+C5683,Monthly,DSL,18,33.52,1.0,1,50,1
+C5684,Two year,Cable,32,39.16,,0,0,0
+C5685,Monthly,DSL,33,34.77,0.0,4,0,0
+C5686,Monthly,DSL,17,29.09,0.0,2,0,0
+C5687,Monthly,Fiber,22,57.34,1.0,1,0,0
+C5688,Monthly,Fiber,7,53.81,4.0,1,50,1
+C5689,One year,Fiber,47,64.95,1.0,0,0,0
+C5690,Monthly,Fiber,23,67.59,1.0,0,0,0
+C5691,Two year,DSL,29,49.61,2.0,2,0,0
+C5692,Monthly,DSL,10,29.65,1.0,1,0,0
+C5693,Two year,Cable,42,43.87,1.0,0,0,0
+C5694,Monthly,Cable,1,49.06,1.0,1,0,0
+C5695,Monthly,Cable,10,56.3,1.0,0,0,0
+C5696,Monthly,Cable,12,39.42,0.0,0,25,1
+C5697,Monthly,DSL,5,32.59,2.0,0,25,1
+C5698,Monthly,DSL,1,45.07,2.0,1,25,1
+C5699,Monthly,Cable,9,63.1,,2,25,1
+C5700,Two year,Cable,45,43.48,,1,0,0
+C5701,One year,DSL,20,20.7,2.0,0,0,0
+C5702,One year,DSL,38,33.52,0.0,0,0,0
+C5703,Monthly,DSL,1,32.83,0.0,0,0,0
+C5704,Two year,Fiber,43,78.45,3.0,1,0,0
+C5705,Monthly,Fiber,65,76.91,1.0,1,0,0
+C5706,One year,Cable,36,50.11,1.0,0,0,0
+C5707,Two year,DSL,32,27.76,0.0,0,0,0
+C5708,One year,Fiber,38,72.37,4.0,0,25,1
+C5709,Monthly,Fiber,33,62.69,0.0,1,0,1
+C5710,Monthly,Cable,1,41.99,3.0,0,25,1
+C5711,Two year,DSL,23,34.27,0.0,0,0,0
+C5712,One year,Cable,38,65.82,,0,0,0
+C5713,One year,DSL,27,49.26,2.0,0,0,0
+C5714,Monthly,Cable,13,61.62,0.0,0,0,0
+C5715,Monthly,Cable,46,36.53,1.0,0,0,0
+C5716,Two year,Cable,42,54.77,1.0,0,0,0
+C5717,Monthly,Fiber,4,63.46,1.0,0,0,0
+C5718,Two year,Cable,33,53.66,0.0,1,0,0
+C5719,Monthly,DSL,5,41.97,5.0,1,25,1
+C5720,Monthly,Cable,2,55.46,1.0,0,50,1
+C5721,Monthly,Fiber,36,64.34,1.0,0,25,1
+C5722,Monthly,DSL,10,26.52,2.0,0,25,1
+C5723,One year,Cable,53,55.54,2.0,2,0,0
+C5724,One year,Cable,36,60.01,2.0,1,0,0
+C5725,Monthly,Fiber,32,63.63,,1,50,1
+C5726,Monthly,Cable,42,,4.0,1,0,0
+C5727,One year,DSL,30,33.73,2.0,1,0,0
+C5728,Monthly,Fiber,1,65.2,0.0,0,0,0
+C5729,Monthly,Fiber,21,77.65,1.0,2,0,0
+C5730,Two year,Fiber,43,78.38,3.0,0,0,0
+C5731,One year,Fiber,51,76.53,4.0,1,0,0
+C5732,Monthly,Fiber,16,64.83,1.0,1,0,0
+C5733,Two year,DSL,15,27.62,0.0,1,0,0
+C5734,One year,Cable,25,47.16,,1,0,0
+C5735,One year,Cable,39,50.88,2.0,0,0,0
+C5736,Monthly,DSL,33,41.81,0.0,1,0,0
+C5737,One year,Fiber,16,73.34,0.0,0,0,0
+C5738,Monthly,Fiber,23,67.1,,0,0,0
+C5739,Monthly,Fiber,16,74.61,1.0,0,0,0
+C5740,Monthly,Fiber,4,76.43,3.0,0,50,1
+C5741,Monthly,Cable,4,48.95,1.0,1,0,0
+C5742,Monthly,Fiber,21,62.06,1.0,1,0,0
+C5743,Monthly,Cable,18,53.86,1.0,0,0,0
+C5744,One year,Fiber,35,77.89,0.0,0,0,0
+C5745,One year,Cable,13,55.67,1.0,0,0,0
+C5746,One year,Fiber,51,61.68,1.0,0,0,0
+C5747,Two year,DSL,13,38.58,1.0,0,0,0
+C5748,Monthly,Cable,25,50.9,1.0,0,0,0
+C5749,Monthly,Cable,36,48.22,1.0,0,50,1
+C5750,Monthly,Cable,27,48.91,1.0,0,0,0
+C5751,Monthly,Fiber,22,65.74,0.0,0,0,0
+C5752,Monthly,Cable,24,44.72,1.0,0,0,0
+C5753,Monthly,Fiber,1,72.6,1.0,0,0,0
+C5754,Monthly,DSL,4,,1.0,1,0,0
+C5755,Monthly,DSL,11,36.12,1.0,0,0,0
+C5756,One year,DSL,20,25.76,0.0,3,0,0
+C5757,Monthly,DSL,19,36.96,2.0,1,0,0
+C5758,One year,Cable,47,62.98,0.0,1,0,0
+C5759,Monthly,DSL,72,26.51,2.0,0,0,0
+C5760,Monthly,Fiber,10,70.9,,1,0,0
+C5761,Monthly,Fiber,4,70.06,2.0,2,25,1
+C5762,Monthly,Fiber,16,72.4,0.0,0,0,0
+C5763,Monthly,DSL,5,41.07,2.0,2,50,1
+C5764,One year,DSL,37,,1.0,0,0,0
+C5765,Two year,Cable,34,57.32,1.0,0,0,0
+C5766,Monthly,DSL,5,40.56,0.0,0,0,0
+C5767,One year,Fiber,39,67.82,3.0,1,0,0
+C5768,One year,Cable,44,,0.0,0,0,0
+C5769,One year,Cable,20,60.12,2.0,0,0,0
+C5770,Monthly,DSL,15,46.87,1.0,0,0,0
+C5771,Two year,DSL,44,33.78,2.0,0,0,0
+C5772,Monthly,Fiber,1,77.21,1.0,1,50,1
+C5773,Monthly,Cable,3,50.44,2.0,2,0,0
+C5774,Monthly,Cable,29,44.26,0.0,0,0,0
+C5775,Two year,Fiber,50,89.93,,3,0,0
+C5776,One year,DSL,53,44.21,2.0,0,0,0
+C5777,Two year,Cable,43,57.07,0.0,1,0,0
+C5778,Monthly,DSL,6,33.64,1.0,0,0,0
+C5779,One year,Fiber,11,72.63,2.0,0,0,0
+C5780,One year,Fiber,50,67.25,2.0,0,0,0
+C5781,Monthly,DSL,51,51.31,2.0,0,0,0
+C5782,One year,Fiber,24,66.48,1.0,0,0,0
+C5783,One year,Fiber,25,71.34,0.0,1,0,0
+C5784,Monthly,DSL,22,43.05,0.0,0,0,0
+C5785,One year,Fiber,26,69.91,2.0,0,0,0
+C5786,Monthly,Cable,15,58.33,1.0,0,0,0
+C5787,Monthly,Fiber,12,73.06,2.0,1,0,0
+C5788,Monthly,Cable,27,50.27,1.0,1,25,1
+C5789,Monthly,Cable,38,50.88,1.0,2,0,0
+C5790,One year,Cable,20,34.72,1.0,0,0,0
+C5791,One year,DSL,34,43.4,2.0,0,0,0
+C5792,Monthly,Cable,26,55.62,1.0,0,0,0
+C5793,Monthly,Cable,2,53.8,4.0,0,25,1
+C5794,Monthly,Cable,7,52.18,0.0,1,0,0
+C5795,One year,Fiber,72,62.43,3.0,1,0,0
+C5796,Monthly,Fiber,4,,2.0,0,25,1
+C5797,Monthly,Fiber,16,63.16,1.0,2,50,1
+C5798,Monthly,Fiber,12,65.93,1.0,2,50,1
+C5799,Monthly,Cable,2,40.92,2.0,0,0,0
+C5800,Monthly,DSL,6,32.43,0.0,0,0,0
+C5801,Two year,Fiber,42,78.67,1.0,2,0,0
+C5802,Monthly,DSL,4,38.94,2.0,1,0,0
+C5803,One year,Fiber,16,62.91,,0,0,0
+C5804,Monthly,Cable,14,43.27,1.0,0,0,0
+C5805,One year,DSL,34,44.05,1.0,3,0,0
+C5806,Monthly,DSL,27,33.33,1.0,4,0,0
+C5807,Monthly,Fiber,23,77.22,2.0,1,25,1
+C5808,Monthly,Fiber,4,83.6,0.0,3,0,0
+C5809,One year,DSL,11,43.47,1.0,1,0,0
+C5810,One year,Fiber,29,61.69,,0,0,0
+C5811,One year,DSL,72,17.03,0.0,0,0,0
+C5812,Monthly,Fiber,52,83.12,1.0,0,0,0
+C5813,Monthly,Cable,38,39.23,2.0,0,0,0
+C5814,Monthly,Cable,58,38.76,1.0,0,0,0
+C5815,Monthly,DSL,12,30.83,3.0,0,0,0
+C5816,One year,Fiber,10,67.39,2.0,0,0,0
+C5817,Monthly,Fiber,18,74.99,2.0,3,0,0
+C5818,Monthly,Fiber,7,64.73,3.0,1,50,1
+C5819,Monthly,Cable,17,43.04,3.0,0,25,1
+C5820,One year,DSL,7,41.94,1.0,0,0,0
+C5821,Monthly,Cable,7,42.45,,1,0,0
+C5822,Monthly,Fiber,37,92.1,2.0,0,0,0
+C5823,One year,Fiber,56,58.96,0.0,0,0,0
+C5824,One year,Cable,19,50.78,,2,0,0
+C5825,Monthly,Cable,11,59.64,3.0,0,50,1
+C5826,Monthly,Cable,10,50.45,2.0,1,50,1
+C5827,Two year,Cable,25,37.18,0.0,0,0,0
+C5828,Monthly,Fiber,12,70.0,5.0,0,25,1
+C5829,One year,Cable,50,58.96,2.0,0,0,0
+C5830,Monthly,DSL,2,29.41,0.0,1,0,0
+C5831,One year,DSL,20,22.22,0.0,1,0,0
+C5832,Monthly,Fiber,3,69.89,1.0,0,50,1
+C5833,Monthly,Fiber,1,53.09,0.0,1,0,0
+C5834,One year,Cable,26,54.16,2.0,0,0,0
+C5835,Monthly,Fiber,36,76.21,0.0,1,25,1
+C5836,Two year,Cable,24,51.46,1.0,1,0,0
+C5837,One year,Fiber,19,61.01,3.0,0,0,0
+C5838,Monthly,DSL,7,44.1,0.0,1,0,0
+C5839,Monthly,Cable,11,61.33,3.0,0,0,1
+C5840,Monthly,Fiber,15,79.78,1.0,0,0,0
+C5841,Two year,Fiber,31,67.12,2.0,0,0,0
+C5842,Monthly,Cable,72,54.48,2.0,0,0,0
+C5843,Monthly,Cable,13,44.75,0.0,0,0,0
+C5844,Monthly,Fiber,17,80.26,,0,0,0
+C5845,One year,Fiber,12,66.85,0.0,1,0,0
+C5846,One year,DSL,32,25.56,1.0,0,0,0
+C5847,Monthly,Fiber,10,68.59,2.0,0,0,0
+C5848,Monthly,DSL,20,39.82,1.0,1,0,0
+C5849,One year,DSL,40,34.52,2.0,0,0,0
+C5850,Monthly,DSL,10,33.98,2.0,1,0,0
+C5851,Monthly,DSL,11,27.5,1.0,2,0,0
+C5852,One year,DSL,59,35.98,0.0,0,0,0
+C5853,Monthly,DSL,4,,1.0,1,0,0
+C5854,Monthly,DSL,17,35.85,0.0,1,0,0
+C5855,Monthly,Fiber,18,68.98,,0,0,0
+C5856,Monthly,Fiber,5,69.62,1.0,0,0,0
+C5857,Monthly,DSL,21,28.55,1.0,1,0,0
+C5858,Monthly,DSL,40,49.87,2.0,0,0,0
+C5859,Two year,Fiber,40,57.06,0.0,0,0,0
+C5860,Monthly,Cable,20,52.05,0.0,2,0,0
+C5861,Monthly,Cable,6,59.6,1.0,2,50,1
+C5862,Monthly,Cable,24,36.15,0.0,2,0,0
+C5863,Two year,Fiber,36,56.56,1.0,0,0,0
+C5864,Two year,Cable,31,56.06,0.0,0,0,0
+C5865,One year,Fiber,43,90.96,1.0,0,0,0
+C5866,Two year,DSL,29,43.86,3.0,1,0,0
+C5867,One year,DSL,67,31.95,2.0,2,0,0
+C5868,One year,DSL,35,30.72,1.0,0,0,0
+C5869,Monthly,Cable,8,45.39,4.0,0,25,1
+C5870,Monthly,Cable,8,,0.0,0,0,0
+C5871,One year,Fiber,24,64.91,0.0,1,0,0
+C5872,One year,Fiber,39,77.25,1.0,0,0,0
+C5873,Two year,Fiber,28,67.45,0.0,0,0,0
+C5874,Monthly,Cable,12,53.03,1.0,0,0,1
+C5875,Two year,DSL,17,41.59,,1,0,0
+C5876,Monthly,Fiber,13,64.68,2.0,1,0,0
+C5877,Two year,Fiber,46,66.97,,0,0,0
+C5878,Two year,DSL,49,36.5,3.0,1,0,0
+C5879,Monthly,DSL,12,28.51,3.0,0,25,1
+C5880,Monthly,DSL,17,35.8,3.0,0,25,1
+C5881,Two year,Cable,27,55.18,1.0,0,0,0
+C5882,Two year,Fiber,48,70.3,2.0,0,0,0
+C5883,One year,Cable,24,36.65,1.0,0,0,0
+C5884,Monthly,Fiber,5,,4.0,1,25,1
+C5885,Monthly,Fiber,13,68.46,3.0,0,50,1
+C5886,Monthly,DSL,8,34.8,1.0,0,0,0
+C5887,Two year,Cable,22,40.61,1.0,0,0,0
+C5888,Two year,Fiber,13,70.52,1.0,0,0,0
+C5889,Monthly,Cable,26,49.12,0.0,3,0,0
+C5890,One year,Cable,45,45.36,,1,0,0
+C5891,Two year,Cable,28,43.8,4.0,0,0,0
+C5892,Monthly,Cable,15,48.65,2.0,1,0,0
+C5893,Two year,Fiber,11,54.66,1.0,0,0,0
+C5894,Monthly,Fiber,1,71.9,3.0,2,25,1
+C5895,Monthly,Cable,5,45.84,1.0,0,25,1
+C5896,Monthly,Cable,15,58.2,,2,25,1
+C5897,Monthly,Cable,36,35.14,3.0,3,0,1
+C5898,One year,DSL,19,31.01,4.0,1,0,0
+C5899,Monthly,Fiber,6,72.26,0.0,1,0,0
+C5900,Monthly,DSL,19,36.99,3.0,1,0,0
+C5901,Monthly,DSL,24,31.41,0.0,1,0,0
+C5902,One year,Cable,32,57.62,0.0,1,0,0
+C5903,Monthly,Cable,29,46.12,3.0,1,0,0
+C5904,Monthly,Fiber,5,73.98,0.0,3,25,1
+C5905,Monthly,Cable,22,49.48,0.0,2,0,0
+C5906,One year,Cable,51,47.81,1.0,0,0,0
+C5907,Two year,Cable,26,43.67,4.0,1,0,0
+C5908,One year,Cable,20,44.39,,2,0,0
+C5909,One year,Fiber,72,65.42,0.0,0,0,0
+C5910,One year,Cable,43,52.49,1.0,0,0,0
+C5911,Monthly,DSL,15,30.12,1.0,1,0,0
+C5912,Monthly,Fiber,13,61.5,0.0,1,0,0
+C5913,Monthly,Cable,12,54.59,2.0,2,25,1
+C5914,Two year,Fiber,39,70.93,1.0,1,0,0
+C5915,Monthly,DSL,1,39.2,1.0,1,0,0
+C5916,One year,Fiber,51,70.47,1.0,0,0,0
+C5917,Monthly,Fiber,2,83.18,1.0,0,25,1
+C5918,Monthly,Cable,8,,2.0,1,0,0
+C5919,Monthly,Cable,30,52.34,3.0,0,0,0
+C5920,Monthly,Fiber,7,73.75,2.0,0,50,1
+C5921,One year,Fiber,14,77.71,0.0,0,0,0
+C5922,Monthly,Cable,5,51.11,1.0,0,0,0
+C5923,One year,Cable,25,55.65,3.0,0,0,0
+C5924,Monthly,Cable,14,48.28,3.0,2,25,1
+C5925,Monthly,Cable,2,62.3,2.0,0,0,1
+C5926,Monthly,DSL,16,33.57,1.0,0,0,0
+C5927,Monthly,DSL,2,9.09,0.0,0,0,0
+C5928,Monthly,Fiber,23,75.12,0.0,0,0,0
+C5929,One year,Fiber,30,67.27,2.0,1,0,0
+C5930,Two year,Fiber,16,68.58,1.0,0,0,0
+C5931,Two year,DSL,43,,2.0,0,0,0
+C5932,Monthly,Cable,4,,3.0,1,0,0
+C5933,Monthly,DSL,12,20.59,1.0,2,25,1
+C5934,Monthly,Cable,8,48.65,0.0,1,0,0
+C5935,One year,Cable,60,39.29,1.0,1,0,0
+C5936,Monthly,Cable,26,54.77,2.0,0,0,0
+C5937,One year,DSL,55,38.97,1.0,0,0,0
+C5938,Monthly,Fiber,29,66.46,1.0,0,0,0
+C5939,Two year,Fiber,45,76.55,0.0,0,0,0
+C5940,Monthly,DSL,9,19.45,1.0,0,0,0
+C5941,Monthly,Cable,37,49.17,0.0,1,0,0
+C5942,Monthly,Fiber,1,77.01,3.0,0,25,1
+C5943,Two year,Fiber,60,80.82,2.0,0,0,0
+C5944,One year,Cable,72,54.41,2.0,0,0,0
+C5945,Monthly,DSL,20,46.89,3.0,1,50,1
+C5946,Monthly,Fiber,8,73.29,0.0,0,0,0
+C5947,One year,Fiber,46,68.92,2.0,0,0,0
+C5948,Monthly,Cable,12,52.58,2.0,0,50,1
+C5949,Monthly,Fiber,30,89.47,1.0,0,0,0
+C5950,Two year,Fiber,49,87.43,2.0,0,0,0
+C5951,Two year,Cable,58,53.15,3.0,0,0,0
+C5952,Monthly,Cable,8,54.09,3.0,0,25,1
+C5953,Monthly,DSL,6,39.23,2.0,0,0,0
+C5954,Two year,Fiber,20,58.4,1.0,0,0,0
+C5955,Monthly,Fiber,4,66.02,1.0,1,50,1
+C5956,Two year,DSL,20,36.32,2.0,0,0,0
+C5957,Two year,Fiber,35,63.94,0.0,1,0,0
+C5958,One year,Cable,46,48.36,1.0,1,0,0
+C5959,One year,Cable,22,40.35,1.0,1,0,0
+C5960,One year,Cable,18,49.19,3.0,0,0,0
+C5961,Monthly,DSL,47,42.75,2.0,0,0,0
+C5962,One year,Cable,31,50.4,0.0,2,0,0
+C5963,Monthly,Cable,18,56.4,1.0,0,0,0
+C5964,One year,Fiber,56,68.59,0.0,0,0,0
+C5965,One year,Cable,14,,0.0,0,0,0
+C5966,Monthly,DSL,13,35.92,2.0,0,0,0
+C5967,One year,DSL,54,20.81,1.0,0,0,0
+C5968,Monthly,Cable,29,,0.0,0,0,0
+C5969,Two year,Cable,29,47.22,0.0,1,0,0
+C5970,One year,Fiber,28,65.36,1.0,2,0,0
+C5971,Monthly,Fiber,30,72.78,0.0,0,0,0
+C5972,One year,Fiber,34,63.66,1.0,0,0,0
+C5973,Monthly,Fiber,6,77.08,1.0,1,25,1
+C5974,Monthly,Cable,30,56.33,0.0,0,0,0
+C5975,Monthly,Cable,32,50.76,0.0,1,0,0
+C5976,Monthly,Cable,32,44.57,6.0,0,25,1
+C5977,Monthly,Cable,5,40.77,1.0,0,0,0
+C5978,Monthly,DSL,37,39.7,2.0,0,0,0
+C5979,Monthly,DSL,9,32.69,4.0,1,25,1
+C5980,One year,Fiber,25,91.25,1.0,1,0,0
+C5981,Monthly,Fiber,22,76.61,,1,25,1
+C5982,Two year,Cable,21,60.95,0.0,0,0,0
+C5983,Monthly,DSL,10,27.56,3.0,0,50,1
+C5984,One year,Cable,59,49.25,4.0,0,0,0
+C5985,Monthly,Fiber,25,65.87,2.0,1,50,1
+C5986,Two year,DSL,23,15.71,1.0,2,0,0
+C5987,One year,Fiber,36,71.63,1.0,0,0,0
+C5988,One year,DSL,25,31.41,0.0,0,0,0
+C5989,Monthly,DSL,9,32.35,0.0,3,0,0
+C5990,One year,Cable,69,52.73,2.0,1,0,0
+C5991,Monthly,DSL,5,42.75,2.0,0,0,0
+C5992,One year,Fiber,22,74.33,2.0,0,0,0
+C5993,Two year,DSL,21,48.42,0.0,0,0,0
+C5994,Monthly,Cable,26,44.45,0.0,0,0,0
+C5995,Monthly,Fiber,2,76.29,2.0,2,25,1
+C5996,One year,Fiber,59,63.77,0.0,0,0,0
+C5997,Two year,Cable,48,47.81,0.0,0,0,0
+C5998,Two year,DSL,20,43.44,1.0,0,0,0
+C5999,Monthly,Fiber,2,73.85,0.0,0,0,0
+C6000,Two year,Fiber,23,71.73,3.0,0,0,0
+C6001,Monthly,DSL,13,36.61,1.0,0,0,0
+C6002,Monthly,Fiber,8,75.12,0.0,1,25,1
+C6003,One year,Cable,60,59.94,2.0,0,0,0
+C6004,Monthly,Cable,5,54.75,0.0,1,0,0
+C6005,Two year,Cable,15,46.5,0.0,1,0,0
+C6006,Monthly,DSL,7,41.47,0.0,0,0,0
+C6007,Monthly,Cable,17,49.69,2.0,1,0,0
+C6008,Two year,Fiber,58,72.06,2.0,1,0,0
+C6009,Monthly,DSL,50,36.18,3.0,0,0,0
+C6010,Monthly,Cable,9,57.46,1.0,0,0,0
+C6011,One year,Cable,21,51.76,2.0,1,0,0
+C6012,Two year,Fiber,50,67.02,1.0,0,0,0
+C6013,Monthly,DSL,43,,3.0,0,0,0
+C6014,One year,Cable,22,39.6,1.0,0,0,0
+C6015,Monthly,DSL,6,37.76,1.0,1,0,0
+C6016,Monthly,Cable,7,44.85,0.0,1,25,1
+C6017,Monthly,Fiber,6,76.82,1.0,0,0,0
+C6018,Monthly,DSL,20,35.32,0.0,1,0,0
+C6019,One year,Cable,17,52.17,3.0,1,0,0
+C6020,Monthly,Fiber,46,69.62,1.0,0,0,0
+C6021,Monthly,Fiber,14,90.07,1.0,0,0,0
+C6022,One year,Fiber,24,77.59,1.0,0,0,0
+C6023,Two year,DSL,48,39.13,1.0,0,0,0
+C6024,One year,DSL,27,40.34,1.0,1,0,0
+C6025,Monthly,DSL,11,16.11,1.0,0,0,0
+C6026,Two year,Cable,19,,1.0,0,0,0
+C6027,Monthly,Fiber,2,79.47,0.0,1,25,1
+C6028,Monthly,DSL,26,45.06,0.0,0,0,0
+C6029,Two year,Cable,13,43.87,0.0,0,0,0
+C6030,Monthly,DSL,10,18.44,2.0,0,0,0
+C6031,Monthly,Fiber,6,59.58,1.0,0,25,1
+C6032,Monthly,Cable,10,53.98,1.0,1,0,0
+C6033,Monthly,DSL,1,33.28,1.0,1,25,1
+C6034,Monthly,Fiber,9,,,1,0,0
+C6035,Two year,Cable,29,47.94,0.0,0,0,0
+C6036,Monthly,Fiber,1,71.92,1.0,0,50,1
+C6037,Monthly,Cable,7,53.93,2.0,0,0,0
+C6038,Monthly,Fiber,34,68.83,1.0,0,0,0
+C6039,Two year,DSL,28,31.25,,0,0,0
+C6040,Monthly,Fiber,6,64.84,1.0,2,50,1
+C6041,Monthly,DSL,31,,0.0,1,0,0
+C6042,One year,Cable,12,50.0,0.0,2,0,0
+C6043,Two year,DSL,16,42.57,1.0,0,0,0
+C6044,Monthly,Fiber,26,70.22,2.0,1,50,1
+C6045,Two year,DSL,25,30.39,,1,0,0
+C6046,Monthly,DSL,4,26.17,3.0,0,25,1
+C6047,Monthly,Cable,19,,1.0,0,0,0
+C6048,One year,DSL,30,37.87,1.0,3,0,0
+C6049,Monthly,Fiber,19,70.61,1.0,0,0,0
+C6050,Monthly,Fiber,1,80.32,1.0,1,25,1
+C6051,Monthly,Cable,27,48.69,3.0,1,0,0
+C6052,Monthly,Cable,8,46.45,3.0,1,25,1
+C6053,Two year,DSL,13,45.86,1.0,0,0,0
+C6054,One year,DSL,25,42.57,0.0,0,0,0
+C6055,Monthly,Cable,14,59.25,1.0,0,0,0
+C6056,Monthly,Cable,18,40.06,0.0,0,50,1
+C6057,One year,Fiber,46,69.34,0.0,0,0,0
+C6058,Two year,DSL,28,36.64,0.0,1,0,0
+C6059,One year,Fiber,22,71.42,1.0,2,0,0
+C6060,One year,Fiber,38,51.25,0.0,1,0,0
+C6061,Monthly,DSL,20,35.16,0.0,0,0,0
+C6062,One year,DSL,40,34.62,4.0,1,0,0
+C6063,Two year,DSL,30,43.47,0.0,1,0,0
+C6064,Monthly,Fiber,18,68.02,1.0,0,0,0
+C6065,Monthly,DSL,25,35.31,2.0,1,0,0
+C6066,Monthly,DSL,6,33.42,2.0,0,0,0
+C6067,One year,Fiber,20,61.14,3.0,0,0,0
+C6068,One year,DSL,36,,0.0,0,0,0
+C6069,Monthly,Fiber,5,84.82,1.0,0,0,0
+C6070,Monthly,Fiber,8,62.23,1.0,0,0,0
+C6071,Two year,Fiber,33,81.94,2.0,0,0,0
+C6072,Monthly,Fiber,11,83.32,5.0,1,50,1
+C6073,Monthly,Fiber,6,58.93,1.0,0,0,0
+C6074,Monthly,Cable,20,39.57,2.0,0,0,0
+C6075,Monthly,Cable,5,43.51,1.0,1,50,1
+C6076,Monthly,Fiber,6,62.26,1.0,1,50,1
+C6077,Two year,DSL,36,,2.0,0,0,0
+C6078,Monthly,DSL,4,26.56,0.0,1,0,0
+C6079,Monthly,Fiber,26,67.01,1.0,0,50,1
+C6080,Two year,Cable,50,53.34,1.0,1,0,0
+C6081,Monthly,Cable,15,56.13,3.0,1,50,1
+C6082,Monthly,Cable,8,48.19,1.0,0,0,0
+C6083,Monthly,Fiber,15,61.92,3.0,0,50,1
+C6084,Monthly,Fiber,8,74.1,2.0,0,50,1
+C6085,Monthly,DSL,24,39.67,,0,0,0
+C6086,One year,Fiber,49,,0.0,0,0,0
+C6087,One year,Cable,35,52.95,1.0,1,0,0
+C6088,One year,Cable,5,40.96,,0,0,0
+C6089,One year,Cable,30,44.13,0.0,0,0,0
+C6090,One year,Fiber,29,70.54,1.0,1,0,0
+C6091,Monthly,Cable,15,47.74,0.0,0,0,0
+C6092,One year,Fiber,34,78.47,1.0,0,0,0
+C6093,One year,Fiber,52,68.39,3.0,0,0,0
+C6094,Monthly,Cable,11,51.61,1.0,1,25,1
+C6095,Monthly,Fiber,4,78.64,1.0,2,50,1
+C6096,Monthly,Fiber,26,57.43,2.0,1,0,0
+C6097,Two year,DSL,23,39.82,1.0,0,0,0
+C6098,Monthly,Cable,30,58.91,1.0,0,0,0
+C6099,Monthly,Fiber,6,68.03,1.0,1,25,1
+C6100,One year,Fiber,72,78.41,1.0,3,0,0
+C6101,One year,Fiber,31,60.91,2.0,0,0,0
+C6102,Two year,Cable,72,42.67,,0,0,0
+C6103,One year,Cable,9,38.93,0.0,1,0,0
+C6104,Monthly,Fiber,5,82.37,1.0,1,0,0
+C6105,Monthly,Cable,21,42.78,0.0,1,0,0
+C6106,One year,Cable,33,53.8,4.0,0,0,0
+C6107,One year,DSL,24,21.23,,1,0,0
+C6108,Two year,Cable,18,57.04,,0,0,0
+C6109,Monthly,Cable,22,38.69,0.0,0,0,0
+C6110,One year,DSL,31,28.73,1.0,2,0,0
+C6111,Monthly,DSL,22,13.93,,0,0,0
+C6112,Monthly,Fiber,3,59.19,0.0,0,0,0
+C6113,Two year,Fiber,7,77.12,1.0,0,0,0
+C6114,Monthly,DSL,34,23.33,1.0,0,0,0
+C6115,Monthly,Cable,42,62.27,2.0,1,0,0
+C6116,Two year,Fiber,31,87.16,0.0,1,0,0
+C6117,One year,DSL,31,33.01,1.0,1,0,0
+C6118,Monthly,DSL,16,23.47,1.0,0,0,0
+C6119,One year,Fiber,44,66.49,2.0,0,0,0
+C6120,Two year,DSL,29,36.51,1.0,1,0,0
+C6121,Two year,Fiber,24,53.09,1.0,1,0,0
+C6122,Monthly,Cable,34,44.24,1.0,1,0,0
+C6123,Monthly,Cable,22,50.81,1.0,0,50,1
+C6124,Monthly,Cable,5,52.99,1.0,0,0,0
+C6125,Monthly,Cable,14,,0.0,2,0,0
+C6126,One year,DSL,40,34.13,0.0,1,0,0
+C6127,Two year,Cable,41,50.43,1.0,1,0,0
+C6128,Monthly,Cable,3,58.59,0.0,0,0,0
+C6129,Monthly,Fiber,7,72.07,0.0,0,50,1
+C6130,Monthly,DSL,6,43.25,0.0,1,0,0
+C6131,One year,DSL,60,39.2,4.0,0,0,0
+C6132,One year,Fiber,71,62.77,2.0,1,0,0
+C6133,Monthly,Cable,1,72.11,0.0,1,0,0
+C6134,One year,DSL,20,40.15,1.0,1,0,0
+C6135,Two year,Fiber,63,71.76,1.0,1,0,0
+C6136,Two year,DSL,59,31.6,2.0,1,0,0
+C6137,Monthly,Fiber,7,82.44,1.0,0,0,0
+C6138,One year,Fiber,48,70.42,0.0,0,0,0
+C6139,One year,DSL,30,39.44,1.0,1,0,0
+C6140,Two year,Cable,34,51.51,0.0,0,0,0
+C6141,Monthly,Cable,13,48.63,0.0,1,0,0
+C6142,Monthly,DSL,13,21.87,1.0,0,0,0
+C6143,Monthly,Fiber,2,65.04,0.0,0,50,1
+C6144,Monthly,DSL,11,48.99,2.0,0,50,1
+C6145,Monthly,Cable,14,51.75,0.0,1,0,0
+C6146,Two year,Fiber,14,,1.0,0,0,0
+C6147,One year,Fiber,64,62.4,0.0,0,0,0
+C6148,One year,DSL,30,27.8,0.0,2,0,0
+C6149,One year,Cable,39,46.23,0.0,1,0,0
+C6150,Monthly,DSL,2,33.36,1.0,0,0,0
+C6151,Monthly,Fiber,13,81.57,0.0,0,0,0
+C6152,Monthly,Cable,6,52.59,1.0,0,0,0
+C6153,Two year,Fiber,38,83.54,1.0,1,0,0
+C6154,One year,Cable,59,36.01,0.0,0,0,0
+C6155,One year,Cable,40,48.19,1.0,1,0,0
+C6156,One year,Fiber,28,53.92,2.0,1,25,1
+C6157,One year,Cable,32,31.9,3.0,0,0,0
+C6158,Two year,Fiber,36,71.41,2.0,1,0,0
+C6159,One year,DSL,18,19.91,0.0,0,0,0
+C6160,Two year,DSL,39,35.07,0.0,1,0,0
+C6161,Two year,DSL,57,27.37,3.0,0,0,0
+C6162,One year,Cable,20,58.99,4.0,1,0,0
+C6163,Two year,Cable,72,59.39,0.0,1,0,0
+C6164,Monthly,DSL,37,21.63,0.0,0,0,0
+C6165,Monthly,Fiber,32,75.79,0.0,2,0,0
+C6166,Two year,Cable,21,49.43,2.0,0,0,0
+C6167,Monthly,DSL,18,38.8,1.0,0,0,0
+C6168,Monthly,Fiber,21,65.26,1.0,2,0,0
+C6169,Monthly,DSL,6,44.57,1.0,1,0,0
+C6170,One year,DSL,33,42.61,0.0,0,0,0
+C6171,Monthly,DSL,2,34.13,1.0,1,0,0
+C6172,One year,Cable,56,36.46,1.0,1,0,0
+C6173,Monthly,DSL,5,14.87,3.0,1,25,1
+C6174,One year,Cable,39,57.61,2.0,0,0,0
+C6175,Two year,DSL,18,36.06,0.0,1,0,0
+C6176,One year,Cable,11,37.7,0.0,0,0,0
+C6177,Monthly,Fiber,25,61.64,2.0,2,0,0
+C6178,One year,Cable,12,70.89,2.0,1,0,0
+C6179,Two year,Cable,30,40.41,1.0,0,0,0
+C6180,One year,DSL,31,37.31,3.0,3,0,0
+C6181,Monthly,DSL,20,45.26,2.0,0,0,0
+C6182,Monthly,Cable,18,68.71,0.0,0,50,1
+C6183,Two year,DSL,72,37.25,3.0,1,0,0
+C6184,One year,Cable,17,53.66,1.0,1,0,0
+C6185,Monthly,Fiber,29,59.83,1.0,1,0,0
+C6186,One year,Cable,12,53.4,0.0,0,0,0
+C6187,One year,DSL,40,34.26,3.0,1,0,0
+C6188,Monthly,Cable,10,40.59,2.0,0,0,0
+C6189,Two year,Fiber,11,60.06,3.0,1,0,0
+C6190,Monthly,DSL,8,,2.0,0,0,0
+C6191,Monthly,Cable,25,58.35,0.0,0,0,0
+C6192,Monthly,Fiber,14,91.63,0.0,1,25,1
+C6193,Monthly,DSL,4,31.77,1.0,0,0,0
+C6194,Two year,Fiber,17,52.84,1.0,0,0,0
+C6195,One year,DSL,29,51.47,1.0,0,0,0
+C6196,Monthly,DSL,38,39.83,1.0,2,50,1
+C6197,Monthly,Cable,3,63.84,1.0,1,0,0
+C6198,Monthly,Cable,45,43.97,3.0,0,0,0
+C6199,One year,Cable,49,46.39,2.0,1,50,1
+C6200,Two year,Cable,15,,3.0,3,0,0
+C6201,Monthly,Fiber,4,63.17,1.0,0,50,1
+C6202,Monthly,Fiber,18,69.23,,0,0,0
+C6203,Monthly,Cable,27,49.64,0.0,1,0,0
+C6204,Monthly,Fiber,32,77.25,1.0,2,0,0
+C6205,One year,Fiber,50,78.5,2.0,1,0,0
+C6206,Two year,DSL,30,28.42,,1,0,0
+C6207,Monthly,DSL,21,42.61,2.0,0,50,1
+C6208,Monthly,DSL,14,33.04,1.0,0,0,0
+C6209,Monthly,DSL,8,34.05,1.0,0,0,0
+C6210,Monthly,Fiber,5,71.23,0.0,0,0,0
+C6211,One year,Cable,23,57.77,3.0,1,0,0
+C6212,Monthly,DSL,12,34.21,1.0,0,0,0
+C6213,One year,Cable,35,54.06,4.0,0,0,0
+C6214,One year,DSL,8,28.74,0.0,1,0,0
+C6215,Monthly,DSL,13,23.28,2.0,2,25,1
+C6216,One year,Cable,25,40.86,0.0,0,0,0
+C6217,Monthly,Fiber,13,72.23,,0,0,0
+C6218,One year,Fiber,30,70.84,2.0,1,0,0
+C6219,Monthly,Fiber,19,71.45,0.0,1,0,0
+C6220,One year,Cable,28,39.07,1.0,3,0,0
+C6221,One year,Fiber,50,63.78,1.0,0,0,0
+C6222,One year,Cable,24,50.42,1.0,0,0,0
+C6223,Monthly,Cable,3,56.0,0.0,0,50,1
+C6224,Two year,Fiber,39,74.36,0.0,1,0,0
+C6225,Monthly,Cable,23,47.45,2.0,0,25,1
+C6226,One year,DSL,34,29.31,1.0,1,0,0
+C6227,Monthly,Fiber,72,57.66,0.0,0,0,0
+C6228,Monthly,Fiber,10,65.78,1.0,0,0,0
+C6229,One year,Cable,14,59.64,2.0,1,0,0
+C6230,Monthly,Cable,5,48.24,1.0,0,0,0
+C6231,One year,Cable,40,45.46,1.0,2,0,0
+C6232,Monthly,Fiber,5,72.31,1.0,0,50,1
+C6233,One year,Cable,36,72.65,1.0,1,0,0
+C6234,One year,DSL,42,31.21,1.0,0,0,0
+C6235,Two year,Fiber,23,61.98,5.0,0,0,0
+C6236,Monthly,DSL,6,20.96,1.0,1,0,0
+C6237,Monthly,Fiber,13,53.26,1.0,1,0,0
+C6238,Two year,Fiber,26,73.3,2.0,1,0,0
+C6239,Monthly,DSL,11,37.7,,0,50,1
+C6240,Monthly,DSL,17,29.88,4.0,0,50,1
+C6241,One year,Cable,38,53.21,0.0,0,0,0
+C6242,Monthly,Cable,18,54.8,2.0,0,0,0
+C6243,Two year,DSL,68,28.56,2.0,1,0,0
+C6244,One year,Cable,29,52.14,1.0,2,0,0
+C6245,One year,DSL,41,41.97,2.0,1,0,0
+C6246,Monthly,Cable,10,37.69,1.0,1,0,0
+C6247,Two year,Cable,54,48.76,0.0,0,0,0
+C6248,Two year,Fiber,30,70.59,2.0,0,0,0
+C6249,One year,Cable,28,35.01,,1,0,0
+C6250,Two year,DSL,14,54.96,1.0,0,0,0
+C6251,Monthly,Fiber,31,78.77,1.0,0,0,0
+C6252,One year,Cable,35,65.73,0.0,0,0,0
+C6253,Two year,DSL,17,22.96,1.0,0,0,0
+C6254,Monthly,DSL,6,34.51,1.0,0,50,1
+C6255,Monthly,Cable,5,59.69,1.0,2,50,1
+C6256,Monthly,DSL,27,,2.0,0,0,0
+C6257,Monthly,Cable,55,67.31,0.0,2,0,0
+C6258,Monthly,DSL,27,25.96,1.0,0,0,0
+C6259,Two year,Fiber,55,69.78,0.0,0,0,0
+C6260,Two year,Fiber,45,66.97,1.0,1,0,0
+C6261,One year,Fiber,24,56.32,2.0,2,0,0
+C6262,One year,DSL,42,33.01,2.0,1,0,0
+C6263,One year,Fiber,53,69.98,3.0,1,0,0
+C6264,Monthly,Cable,3,41.1,0.0,0,0,0
+C6265,Monthly,Fiber,5,65.97,1.0,2,0,0
+C6266,Monthly,DSL,21,42.92,1.0,1,0,0
+C6267,Monthly,DSL,11,42.14,2.0,0,0,0
+C6268,One year,DSL,35,38.85,2.0,0,0,0
+C6269,Monthly,Fiber,12,75.98,0.0,0,25,1
+C6270,Monthly,Fiber,13,,0.0,0,0,1
+C6271,Monthly,Fiber,9,68.65,1.0,0,25,1
+C6272,Monthly,Cable,11,44.18,0.0,0,0,0
+C6273,Two year,DSL,21,35.94,2.0,1,0,0
+C6274,Monthly,Fiber,41,71.37,2.0,1,0,0
+C6275,Monthly,DSL,10,29.69,3.0,1,25,1
+C6276,Monthly,Fiber,8,72.06,1.0,1,0,0
+C6277,Monthly,Cable,4,52.68,1.0,0,0,0
+C6278,Monthly,Cable,31,58.88,2.0,0,0,0
+C6279,One year,Cable,72,42.34,1.0,0,0,0
+C6280,Monthly,DSL,6,45.4,1.0,0,50,1
+C6281,Two year,DSL,45,33.54,4.0,0,0,0
+C6282,Monthly,Fiber,21,58.55,1.0,0,0,0
+C6283,Monthly,Cable,37,59.14,1.0,0,0,0
+C6284,Two year,Fiber,37,74.42,,0,0,0
+C6285,Monthly,Cable,37,51.17,2.0,0,0,0
+C6286,One year,Cable,13,40.71,3.0,0,0,0
+C6287,Monthly,Fiber,40,77.13,1.0,0,25,1
+C6288,Monthly,Cable,6,41.58,2.0,1,0,0
+C6289,Monthly,Cable,21,41.26,,0,0,0
+C6290,Monthly,Cable,16,49.47,0.0,2,0,0
+C6291,Monthly,Fiber,26,77.92,1.0,1,25,1
+C6292,Monthly,DSL,2,35.36,1.0,1,0,0
+C6293,Monthly,Cable,18,51.03,1.0,0,0,0
+C6294,Monthly,DSL,1,27.52,1.0,0,50,1
+C6295,One year,DSL,13,42.71,0.0,1,0,0
+C6296,Monthly,DSL,1,32.08,2.0,0,0,0
+C6297,Monthly,Fiber,22,75.08,3.0,1,50,1
+C6298,Two year,Cable,51,73.37,0.0,0,0,0
+C6299,Monthly,Cable,5,51.89,4.0,0,50,1
+C6300,One year,Cable,23,41.56,2.0,1,0,0
+C6301,Monthly,Cable,16,38.23,3.0,0,0,0
+C6302,Two year,Cable,54,41.97,0.0,1,0,0
+C6303,Monthly,Fiber,16,61.74,2.0,0,0,0
+C6304,Two year,DSL,29,37.24,2.0,0,0,0
+C6305,Monthly,DSL,20,46.02,1.0,0,0,0
+C6306,Monthly,DSL,32,35.16,3.0,0,0,1
+C6307,One year,Cable,55,47.55,3.0,0,0,0
+C6308,Monthly,Cable,28,55.19,2.0,0,25,1
+C6309,One year,Fiber,22,63.05,0.0,1,0,0
+C6310,One year,Fiber,45,68.04,2.0,1,0,0
+C6311,Monthly,Fiber,8,77.57,0.0,1,0,0
+C6312,One year,DSL,34,45.01,2.0,0,0,0
+C6313,Monthly,Cable,7,46.96,1.0,2,0,0
+C6314,Two year,Cable,44,46.94,0.0,1,0,0
+C6315,Monthly,Fiber,2,,2.0,0,25,1
+C6316,Monthly,Cable,7,52.45,0.0,2,50,1
+C6317,One year,DSL,29,47.67,0.0,1,0,0
+C6318,Monthly,DSL,6,35.59,0.0,1,0,0
+C6319,Monthly,Cable,32,40.46,0.0,0,0,0
+C6320,Two year,Cable,14,58.92,0.0,1,0,0
+C6321,Monthly,DSL,54,44.04,2.0,1,0,0
+C6322,Monthly,Cable,25,59.6,0.0,5,50,1
+C6323,Monthly,Cable,8,56.97,0.0,0,0,0
+C6324,One year,Fiber,46,67.08,2.0,0,0,0
+C6325,One year,Fiber,33,61.53,0.0,0,0,0
+C6326,One year,Fiber,45,74.65,1.0,0,0,0
+C6327,Monthly,Cable,35,47.69,1.0,1,0,0
+C6328,Monthly,Cable,41,51.05,2.0,0,0,0
+C6329,Monthly,Fiber,9,80.88,0.0,0,0,0
+C6330,Monthly,Cable,10,35.13,2.0,1,0,0
+C6331,Monthly,Cable,10,35.91,1.0,0,0,0
+C6332,Two year,DSL,15,22.97,0.0,0,0,0
+C6333,Monthly,DSL,26,29.19,0.0,2,50,1
+C6334,Monthly,DSL,7,34.08,2.0,0,0,0
+C6335,One year,DSL,25,37.57,0.0,1,0,0
+C6336,Monthly,Cable,51,43.31,0.0,1,0,0
+C6337,Monthly,Fiber,17,79.41,1.0,1,0,0
+C6338,Two year,DSL,26,32.44,1.0,0,0,0
+C6339,Two year,DSL,33,41.07,2.0,0,0,0
+C6340,Monthly,Cable,5,63.46,1.0,1,25,1
+C6341,Two year,Cable,12,59.22,4.0,0,0,0
+C6342,Monthly,DSL,48,32.48,0.0,0,0,0
+C6343,One year,Fiber,38,69.44,1.0,2,0,0
+C6344,One year,Fiber,30,74.16,2.0,0,0,0
+C6345,One year,Fiber,9,76.81,0.0,0,0,0
+C6346,Monthly,Fiber,13,60.4,0.0,2,50,1
+C6347,Monthly,Fiber,1,60.96,0.0,3,0,0
+C6348,Two year,Fiber,37,65.2,4.0,0,0,0
+C6349,Monthly,DSL,23,43.9,2.0,2,0,0
+C6350,Monthly,Fiber,5,71.77,0.0,0,25,1
+C6351,One year,Fiber,18,69.18,,0,0,0
+C6352,One year,Fiber,37,58.24,2.0,0,0,0
+C6353,Two year,Fiber,44,58.6,2.0,1,0,0
+C6354,Monthly,Cable,24,52.94,1.0,2,0,1
+C6355,One year,Fiber,54,61.12,1.0,0,0,0
+C6356,Monthly,DSL,16,42.87,1.0,3,0,0
+C6357,Monthly,Cable,19,42.84,1.0,2,25,1
+C6358,Monthly,DSL,8,36.41,1.0,0,0,0
+C6359,Monthly,Cable,2,56.01,1.0,0,25,1
+C6360,Monthly,Fiber,10,74.56,1.0,0,0,0
+C6361,Monthly,Cable,24,49.78,3.0,0,50,1
+C6362,Two year,Fiber,16,87.74,0.0,0,0,0
+C6363,Monthly,DSL,12,34.33,1.0,2,0,0
+C6364,Monthly,Cable,19,53.54,1.0,1,0,0
+C6365,Two year,DSL,39,32.27,0.0,1,0,0
+C6366,One year,Cable,21,58.45,1.0,1,0,0
+C6367,One year,Fiber,24,80.07,2.0,0,0,0
+C6368,Two year,Fiber,72,79.9,3.0,0,0,0
+C6369,One year,Fiber,28,72.47,2.0,1,0,0
+C6370,Monthly,DSL,26,42.91,0.0,0,0,0
+C6371,Two year,Fiber,32,61.7,0.0,0,0,0
+C6372,Monthly,DSL,5,31.91,,1,0,1
+C6373,Two year,Cable,26,55.53,3.0,1,0,0
+C6374,Monthly,DSL,11,16.88,1.0,1,50,1
+C6375,Monthly,Cable,29,36.83,3.0,1,25,1
+C6376,Monthly,Fiber,11,75.83,1.0,1,25,1
+C6377,Monthly,DSL,10,36.54,1.0,0,50,1
+C6378,Two year,Cable,29,47.8,2.0,0,0,0
+C6379,Two year,Fiber,22,68.3,1.0,1,0,0
+C6380,One year,Cable,29,62.34,1.0,0,0,0
+C6381,Monthly,Cable,21,53.84,1.0,2,0,0
+C6382,Monthly,DSL,21,32.06,0.0,0,0,0
+C6383,Monthly,Cable,5,37.87,3.0,0,0,0
+C6384,One year,Cable,13,51.04,1.0,1,0,0
+C6385,Monthly,Fiber,30,60.61,1.0,0,0,0
+C6386,Monthly,Fiber,14,68.41,1.0,0,0,0
+C6387,Monthly,Fiber,19,,3.0,2,50,1
+C6388,Two year,Fiber,16,80.49,1.0,1,0,0
+C6389,Two year,Fiber,24,64.14,1.0,0,0,0
+C6390,Monthly,Fiber,11,69.76,0.0,0,0,0
+C6391,Two year,DSL,28,46.68,5.0,0,0,0
+C6392,Monthly,Cable,3,31.61,2.0,0,25,1
+C6393,One year,Cable,35,45.7,0.0,0,0,0
+C6394,Monthly,DSL,2,21.83,,1,0,0
+C6395,Monthly,Cable,4,63.18,1.0,1,25,1
+C6396,One year,DSL,33,38.61,0.0,1,0,0
+C6397,Monthly,Fiber,22,69.4,1.0,0,50,1
+C6398,Monthly,Cable,14,51.45,1.0,1,0,0
+C6399,One year,DSL,29,41.49,1.0,2,0,0
+C6400,One year,Cable,44,54.94,2.0,0,0,0
+C6401,Two year,Cable,11,51.19,,0,0,0
+C6402,Monthly,DSL,7,43.11,2.0,1,25,1
+C6403,Monthly,Fiber,3,73.44,1.0,1,50,1
+C6404,Monthly,Fiber,6,86.51,1.0,0,0,0
+C6405,Monthly,DSL,7,26.28,0.0,0,0,0
+C6406,Monthly,Fiber,9,67.51,0.0,1,0,0
+C6407,Monthly,Cable,5,56.63,1.0,0,0,0
+C6408,One year,Fiber,32,77.1,0.0,0,0,0
+C6409,Monthly,Fiber,30,66.06,3.0,2,25,1
+C6410,One year,Cable,30,61.25,2.0,1,0,0
+C6411,Monthly,Cable,10,58.11,0.0,0,0,0
+C6412,Monthly,Cable,12,64.53,2.0,1,0,1
+C6413,Monthly,Fiber,46,68.13,0.0,0,0,0
+C6414,Monthly,Fiber,9,80.42,0.0,1,0,0
+C6415,Monthly,Cable,31,49.71,0.0,1,0,0
+C6416,Monthly,DSL,7,38.44,4.0,1,0,0
+C6417,One year,Fiber,63,76.77,1.0,0,0,0
+C6418,Two year,DSL,72,31.88,1.0,0,0,0
+C6419,Monthly,Fiber,6,67.8,,1,50,1
+C6420,Monthly,Cable,2,64.94,0.0,0,25,1
+C6421,One year,Cable,12,42.4,0.0,1,0,0
+C6422,Monthly,Fiber,16,74.99,2.0,0,0,0
+C6423,Monthly,DSL,12,46.56,,0,50,1
+C6424,Two year,DSL,41,47.9,2.0,0,0,0
+C6425,Monthly,Fiber,1,68.97,1.0,3,50,1
+C6426,Two year,DSL,65,27.03,0.0,0,0,0
+C6427,One year,DSL,47,44.54,1.0,0,0,0
+C6428,Monthly,DSL,19,30.83,0.0,1,0,0
+C6429,Monthly,Cable,13,50.34,0.0,0,0,0
+C6430,Monthly,Fiber,29,64.26,2.0,0,0,0
+C6431,Monthly,Fiber,17,58.68,1.0,0,25,1
+C6432,Two year,DSL,12,30.17,2.0,1,0,0
+C6433,Monthly,DSL,23,32.99,1.0,1,25,1
+C6434,Monthly,Fiber,14,,1.0,0,50,1
+C6435,Monthly,Fiber,12,81.81,3.0,1,25,1
+C6436,Monthly,DSL,17,32.97,0.0,2,0,0
+C6437,Monthly,Cable,5,63.57,4.0,0,50,1
+C6438,Two year,Cable,13,59.62,1.0,0,0,0
+C6439,One year,Cable,18,45.46,2.0,0,0,0
+C6440,Two year,Cable,28,49.85,1.0,0,0,0
+C6441,One year,DSL,31,31.36,0.0,0,0,0
+C6442,Two year,Fiber,42,69.91,0.0,0,0,0
+C6443,One year,DSL,30,35.86,2.0,0,0,0
+C6444,Monthly,Fiber,1,73.29,0.0,2,0,0
+C6445,One year,Fiber,38,73.66,2.0,0,0,0
+C6446,Monthly,Fiber,19,71.46,1.0,1,0,0
+C6447,Monthly,Cable,35,45.03,2.0,1,0,0
+C6448,Two year,Fiber,32,57.26,3.0,1,0,0
+C6449,Monthly,DSL,53,36.89,1.0,0,0,0
+C6450,Monthly,Cable,26,48.41,0.0,2,0,0
+C6451,Two year,Cable,72,55.53,1.0,0,0,0
+C6452,Monthly,DSL,4,30.03,2.0,0,0,0
+C6453,Monthly,Fiber,3,72.22,0.0,0,0,0
+C6454,Monthly,DSL,29,27.17,0.0,0,0,0
+C6455,Monthly,Cable,6,53.24,1.0,2,0,0
+C6456,Two year,DSL,58,32.88,0.0,1,0,0
+C6457,Monthly,DSL,1,38.54,5.0,0,50,1
+C6458,Two year,Fiber,28,91.43,0.0,0,0,0
+C6459,Monthly,Fiber,36,76.8,1.0,2,0,0
+C6460,Two year,Cable,35,49.23,2.0,0,0,0
+C6461,Two year,Cable,56,52.48,2.0,0,0,0
+C6462,One year,DSL,43,35.43,1.0,0,0,0
+C6463,One year,Fiber,11,69.86,0.0,1,0,0
+C6464,Monthly,Fiber,15,70.73,0.0,1,50,1
+C6465,Monthly,DSL,12,35.27,0.0,1,0,0
+C6466,One year,DSL,27,35.14,2.0,2,0,0
+C6467,Monthly,DSL,8,43.4,4.0,0,0,0
+C6468,Monthly,DSL,6,43.19,1.0,0,0,0
+C6469,One year,Fiber,21,84.42,0.0,1,0,0
+C6470,One year,Fiber,10,74.14,,0,0,0
+C6471,Two year,Cable,24,53.81,1.0,1,0,0
+C6472,Monthly,Cable,5,69.7,2.0,0,0,0
+C6473,Two year,Fiber,21,58.52,0.0,1,0,0
+C6474,Monthly,DSL,17,36.92,1.0,0,0,0
+C6475,One year,DSL,39,39.14,1.0,1,0,0
+C6476,Monthly,DSL,2,40.38,1.0,1,0,0
+C6477,Two year,DSL,70,30.02,0.0,2,0,0
+C6478,Monthly,DSL,11,32.05,0.0,3,0,0
+C6479,Monthly,Fiber,59,58.41,1.0,1,0,0
+C6480,Two year,Cable,57,45.89,0.0,1,0,0
+C6481,One year,Cable,42,34.67,3.0,2,0,0
+C6482,One year,Fiber,61,76.53,1.0,1,0,0
+C6483,Monthly,Fiber,2,68.6,1.0,1,50,1
+C6484,Monthly,DSL,6,26.84,2.0,1,0,0
+C6485,One year,Cable,25,61.48,,1,0,0
+C6486,One year,Cable,72,50.04,2.0,1,0,0
+C6487,One year,DSL,39,27.1,2.0,0,0,0
+C6488,One year,Cable,72,53.84,2.0,1,0,0
+C6489,One year,Fiber,25,66.09,2.0,0,0,0
+C6490,Monthly,DSL,24,19.38,1.0,0,0,0
+C6491,Monthly,Cable,10,50.65,1.0,1,0,0
+C6492,Monthly,Cable,2,,5.0,0,25,1
+C6493,One year,DSL,27,21.06,4.0,0,0,0
+C6494,Monthly,Fiber,72,66.45,1.0,1,0,0
+C6495,One year,Fiber,28,75.7,0.0,1,0,0
+C6496,One year,Fiber,25,72.42,1.0,1,0,0
+C6497,Two year,Cable,50,57.33,2.0,1,0,0
+C6498,Two year,Cable,20,48.04,1.0,0,0,0
+C6499,Monthly,Fiber,15,80.68,1.0,0,0,0
+C6500,One year,Fiber,43,70.17,2.0,1,0,0
+C6501,Monthly,Cable,15,49.34,3.0,1,0,0
+C6502,Monthly,DSL,1,38.31,3.0,0,0,0
+C6503,Monthly,Cable,12,47.74,0.0,2,0,0
+C6504,Two year,Cable,65,47.48,2.0,0,0,0
+C6505,One year,Cable,38,46.3,2.0,0,0,0
+C6506,Monthly,Fiber,17,63.35,1.0,0,0,0
+C6507,Monthly,Cable,10,44.12,1.0,0,0,0
+C6508,One year,Fiber,48,59.15,0.0,1,0,0
+C6509,Two year,Cable,15,54.51,1.0,1,0,0
+C6510,Monthly,Cable,30,,2.0,0,0,0
+C6511,Monthly,Fiber,7,54.1,0.0,1,0,0
+C6512,One year,DSL,15,31.41,0.0,0,0,0
+C6513,One year,Cable,14,50.33,3.0,0,0,0
+C6514,Two year,Cable,12,41.81,,1,0,0
+C6515,Monthly,DSL,6,38.32,2.0,1,25,1
+C6516,Monthly,DSL,4,30.24,1.0,1,0,0
+C6517,Two year,Cable,20,,0.0,0,0,0
+C6518,Monthly,Cable,12,42.29,0.0,0,25,1
+C6519,Monthly,Fiber,32,71.5,1.0,2,0,0
+C6520,Monthly,DSL,11,36.17,3.0,2,0,0
+C6521,One year,DSL,10,53.46,2.0,2,0,0
+C6522,Monthly,Fiber,7,82.63,2.0,1,50,1
+C6523,Monthly,Fiber,7,71.29,0.0,2,50,1
+C6524,One year,DSL,42,35.41,4.0,1,50,1
+C6525,Two year,DSL,54,35.53,0.0,0,0,0
+C6526,Two year,Fiber,17,72.05,1.0,0,0,0
+C6527,Monthly,Cable,6,32.49,2.0,0,0,0
+C6528,One year,Fiber,29,69.61,0.0,0,0,0
+C6529,Monthly,Fiber,8,75.0,1.0,1,0,0
+C6530,Two year,Fiber,32,70.2,2.0,1,0,0
+C6531,One year,DSL,31,25.26,1.0,0,0,0
+C6532,One year,Fiber,32,,0.0,1,0,0
+C6533,Two year,Cable,49,35.27,2.0,0,0,0
+C6534,Monthly,Cable,24,63.01,1.0,0,0,0
+C6535,One year,Fiber,42,75.81,0.0,0,0,0
+C6536,Monthly,Fiber,3,80.72,3.0,0,25,1
+C6537,One year,Cable,39,47.44,1.0,0,0,0
+C6538,Monthly,Fiber,3,63.91,2.0,1,50,1
+C6539,One year,Cable,32,37.21,1.0,0,0,0
+C6540,Monthly,Fiber,11,72.84,2.0,0,0,0
+C6541,Monthly,Cable,15,38.37,0.0,3,0,0
+C6542,One year,Cable,14,43.41,2.0,1,0,0
+C6543,One year,Cable,17,59.34,0.0,0,0,0
+C6544,One year,Cable,25,61.84,1.0,1,0,0
+C6545,Monthly,Fiber,29,67.86,1.0,2,0,0
+C6546,One year,Fiber,8,76.93,0.0,0,0,0
+C6547,One year,Cable,24,51.09,1.0,0,0,0
+C6548,One year,Fiber,32,73.82,0.0,1,0,0
+C6549,Monthly,Fiber,19,59.4,0.0,0,0,0
+C6550,Monthly,Cable,16,52.25,2.0,0,0,0
+C6551,One year,Cable,32,51.92,0.0,1,0,0
+C6552,Monthly,Cable,25,53.14,0.0,0,0,0
+C6553,Two year,DSL,72,38.05,1.0,0,0,0
+C6554,Monthly,Fiber,10,70.95,3.0,0,0,0
+C6555,Monthly,Fiber,4,74.39,,1,50,1
+C6556,Monthly,Cable,29,43.82,1.0,0,0,0
+C6557,Monthly,Cable,7,52.84,,1,0,0
+C6558,Two year,Fiber,15,62.77,5.0,1,25,1
+C6559,Two year,Fiber,50,70.89,2.0,1,0,0
+C6560,Two year,Fiber,19,66.45,3.0,0,0,0
+C6561,One year,Fiber,21,64.3,2.0,2,0,0
+C6562,Two year,Cable,20,45.32,2.0,1,0,0
+C6563,Monthly,DSL,2,30.46,1.0,0,25,1
+C6564,Monthly,DSL,61,41.42,2.0,1,0,0
+C6565,Monthly,Fiber,2,64.25,2.0,0,0,0
+C6566,Monthly,Cable,10,53.04,0.0,0,0,0
+C6567,Two year,DSL,72,39.27,1.0,0,0,0
+C6568,One year,DSL,56,52.69,4.0,0,0,0
+C6569,Monthly,Cable,17,57.88,2.0,1,0,0
+C6570,Monthly,Cable,8,42.56,2.0,0,0,0
+C6571,One year,Fiber,14,60.53,0.0,0,0,0
+C6572,One year,Cable,17,50.73,,1,0,0
+C6573,Monthly,DSL,18,38.94,1.0,0,0,0
+C6574,Monthly,Fiber,28,64.84,1.0,1,0,0
+C6575,Monthly,DSL,17,42.8,,0,25,1
+C6576,Monthly,DSL,12,19.76,1.0,0,0,0
+C6577,One year,Cable,21,33.61,3.0,0,0,0
+C6578,Monthly,Cable,20,44.09,2.0,0,0,0
+C6579,Monthly,DSL,20,40.01,4.0,0,0,0
+C6580,Two year,DSL,51,42.44,0.0,0,0,0
+C6581,Monthly,Fiber,2,70.82,1.0,1,0,0
+C6582,Monthly,Cable,10,61.82,0.0,1,0,0
+C6583,Two year,Cable,33,54.05,2.0,0,0,0
+C6584,Monthly,Cable,20,48.95,,0,0,0
+C6585,Monthly,DSL,2,47.39,2.0,0,0,0
+C6586,Two year,Fiber,36,72.93,1.0,0,0,0
+C6587,Monthly,Fiber,16,63.76,1.0,1,25,1
+C6588,Two year,Cable,8,52.77,0.0,1,0,0
+C6589,One year,DSL,57,,2.0,0,0,0
+C6590,Monthly,Fiber,4,79.04,2.0,0,50,1
+C6591,Monthly,Fiber,14,68.3,0.0,1,0,0
+C6592,Two year,Cable,52,,1.0,3,0,0
+C6593,Monthly,DSL,2,45.52,2.0,2,0,0
+C6594,Monthly,Fiber,26,73.43,1.0,1,0,0
+C6595,Two year,Cable,32,46.15,2.0,0,0,0
+C6596,Monthly,Cable,10,,2.0,1,0,0
+C6597,Two year,DSL,21,,1.0,0,0,0
+C6598,One year,Fiber,49,69.98,1.0,0,0,0
+C6599,One year,DSL,17,37.13,1.0,1,0,0
+C6600,Monthly,Cable,12,58.87,3.0,0,50,1
+C6601,One year,Cable,49,46.93,1.0,1,0,0
+C6602,Two year,Cable,29,50.19,,0,0,0
+C6603,Monthly,DSL,7,49.72,0.0,2,0,0
+C6604,Monthly,Cable,9,47.87,2.0,0,0,0
+C6605,Monthly,DSL,12,29.78,2.0,0,0,0
+C6606,Monthly,Cable,22,50.98,0.0,1,0,0
+C6607,Monthly,DSL,2,43.15,1.0,2,0,1
+C6608,Two year,Cable,12,,1.0,1,0,0
+C6609,Monthly,Fiber,9,68.42,0.0,0,25,1
+C6610,Monthly,DSL,7,30.36,4.0,1,25,1
+C6611,Monthly,DSL,12,49.38,2.0,2,25,1
+C6612,Monthly,Fiber,19,80.24,1.0,0,50,1
+C6613,Monthly,Cable,13,53.04,1.0,1,0,0
+C6614,Monthly,DSL,14,44.5,0.0,0,0,0
+C6615,Monthly,Cable,5,39.21,0.0,0,0,0
+C6616,One year,DSL,17,29.13,3.0,3,50,1
+C6617,Monthly,Fiber,3,,2.0,0,25,1
+C6618,Monthly,Fiber,35,80.91,3.0,2,50,1
+C6619,Two year,Fiber,19,58.32,1.0,1,0,0
+C6620,One year,Fiber,65,72.89,4.0,1,0,0
+C6621,Monthly,Cable,6,47.88,0.0,1,0,0
+C6622,Two year,DSL,18,32.88,0.0,0,0,0
+C6623,One year,Fiber,26,71.15,1.0,0,0,0
+C6624,Monthly,Cable,13,41.42,1.0,0,25,1
+C6625,Monthly,DSL,15,46.81,1.0,0,0,0
+C6626,Monthly,Cable,17,,5.0,1,50,1
+C6627,Monthly,DSL,10,38.04,2.0,0,0,0
+C6628,Monthly,Fiber,20,61.26,2.0,1,0,0
+C6629,Monthly,Cable,40,44.55,0.0,0,0,0
+C6630,Two year,Fiber,29,56.03,0.0,2,0,0
+C6631,One year,DSL,21,46.99,1.0,0,0,0
+C6632,Monthly,DSL,5,56.51,1.0,0,0,0
+C6633,Monthly,DSL,7,,,2,0,0
+C6634,Monthly,DSL,5,38.24,0.0,0,0,0
+C6635,Monthly,Cable,18,66.55,4.0,1,50,1
+C6636,Monthly,Fiber,11,65.13,2.0,2,50,1
+C6637,Monthly,Fiber,33,,2.0,0,0,0
+C6638,Two year,DSL,51,29.69,0.0,0,0,0
+C6639,Monthly,Cable,12,57.09,0.0,1,0,0
+C6640,One year,Fiber,15,73.88,1.0,0,0,0
+C6641,One year,Cable,35,59.13,2.0,2,0,0
+C6642,Monthly,DSL,20,43.65,2.0,0,50,1
+C6643,One year,DSL,33,26.88,0.0,1,0,0
+C6644,Monthly,DSL,9,30.46,1.0,3,0,0
+C6645,Monthly,Cable,36,52.11,0.0,0,0,0
+C6646,Monthly,DSL,6,40.15,3.0,2,25,1
+C6647,Two year,Fiber,54,69.63,2.0,0,0,0
+C6648,Monthly,Cable,9,55.45,0.0,1,0,0
+C6649,Two year,DSL,20,41.9,1.0,1,0,0
+C6650,Monthly,Fiber,36,67.02,2.0,0,0,0
+C6651,Monthly,Cable,5,50.73,0.0,1,0,0
+C6652,Two year,Fiber,41,67.07,1.0,0,0,0
+C6653,One year,DSL,22,25.99,1.0,1,0,0
+C6654,Monthly,Cable,8,58.87,2.0,1,25,1
+C6655,Two year,Cable,47,65.35,1.0,0,0,0
+C6656,One year,Cable,45,49.11,1.0,0,0,0
+C6657,Monthly,DSL,9,49.46,0.0,2,0,0
+C6658,One year,Fiber,46,83.57,0.0,1,0,0
+C6659,One year,DSL,33,,6.0,1,0,0
+C6660,Monthly,Cable,3,47.89,2.0,1,50,1
+C6661,One year,Cable,70,46.25,2.0,1,0,0
+C6662,Two year,Cable,40,58.34,0.0,0,0,0
+C6663,One year,Cable,37,61.32,3.0,1,25,1
+C6664,One year,Fiber,72,66.57,1.0,1,0,0
+C6665,Two year,Cable,32,38.34,3.0,0,0,0
+C6666,One year,Fiber,34,71.15,2.0,0,0,0
+C6667,Monthly,Fiber,2,80.87,0.0,0,0,0
+C6668,One year,Fiber,24,73.8,0.0,0,0,0
+C6669,One year,Cable,22,50.65,5.0,0,0,0
+C6670,One year,Cable,29,,0.0,3,0,0
+C6671,Monthly,Fiber,3,75.57,1.0,0,0,0
+C6672,Monthly,Fiber,10,68.01,1.0,0,0,1
+C6673,Monthly,Fiber,10,70.92,0.0,1,0,0
+C6674,Two year,DSL,21,36.62,2.0,0,0,0
+C6675,Monthly,Fiber,20,66.92,0.0,0,0,0
+C6676,Monthly,Cable,4,42.99,,1,0,0
+C6677,Two year,Cable,44,51.51,0.0,0,0,0
+C6678,Monthly,DSL,7,40.0,1.0,0,0,0
+C6679,Monthly,DSL,8,49.38,3.0,1,0,0
+C6680,Monthly,Fiber,20,68.35,1.0,0,25,1
+C6681,Monthly,DSL,1,27.2,2.0,0,50,1
+C6682,One year,Cable,45,65.58,1.0,1,0,0
+C6683,Monthly,Cable,23,59.13,1.0,0,50,1
+C6684,Monthly,Cable,2,44.54,0.0,0,0,0
+C6685,Monthly,Cable,17,48.56,2.0,1,0,0
+C6686,Monthly,DSL,32,36.17,1.0,1,0,0
+C6687,Two year,Fiber,30,82.19,0.0,1,0,0
+C6688,Monthly,Cable,18,50.56,0.0,0,0,0
+C6689,Monthly,DSL,20,47.21,2.0,1,0,0
+C6690,One year,DSL,72,37.57,0.0,0,0,0
+C6691,Monthly,Fiber,27,64.73,,0,50,1
+C6692,Monthly,Fiber,35,72.29,3.0,0,0,0
+C6693,Monthly,Fiber,55,57.12,0.0,1,0,0
+C6694,One year,Cable,52,45.53,0.0,0,0,0
+C6695,Monthly,Cable,42,55.45,0.0,1,0,0
+C6696,Monthly,DSL,17,29.07,0.0,1,0,0
+C6697,Monthly,Cable,1,47.96,1.0,0,0,0
+C6698,Monthly,DSL,9,25.45,1.0,0,0,0
+C6699,Monthly,DSL,16,35.71,2.0,1,0,0
+C6700,Two year,Cable,25,36.89,0.0,1,0,0
+C6701,Two year,DSL,16,32.68,1.0,0,0,0
+C6702,Two year,DSL,72,41.65,1.0,0,0,0
+C6703,Monthly,DSL,4,,1.0,0,0,0
+C6704,One year,Cable,13,57.85,,0,0,0
+C6705,One year,Fiber,15,73.83,2.0,0,25,1
+C6706,One year,Fiber,52,75.67,1.0,0,0,0
+C6707,Two year,DSL,29,29.72,1.0,1,0,0
+C6708,Monthly,Cable,27,50.03,0.0,0,0,0
+C6709,Monthly,DSL,18,27.31,3.0,1,0,0
+C6710,One year,Fiber,14,64.67,1.0,1,50,1
+C6711,Monthly,Cable,6,46.53,0.0,0,0,0
+C6712,Monthly,Cable,7,54.85,1.0,0,0,0
+C6713,Two year,DSL,59,48.09,2.0,0,0,0
+C6714,Monthly,Cable,9,39.75,1.0,0,0,0
+C6715,Two year,DSL,31,47.55,2.0,1,0,0
+C6716,Two year,Fiber,22,52.0,1.0,0,0,0
+C6717,Monthly,Fiber,10,53.91,,0,25,1
+C6718,One year,DSL,72,49.42,0.0,0,0,0
+C6719,Monthly,Fiber,3,80.37,2.0,0,50,1
+C6720,Monthly,DSL,9,37.11,1.0,0,0,0
+C6721,Two year,Fiber,65,72.36,0.0,1,0,0
+C6722,Two year,Fiber,30,70.85,2.0,0,0,0
+C6723,One year,Cable,23,32.95,2.0,0,0,0
+C6724,Monthly,Fiber,4,76.09,1.0,1,0,0
+C6725,Two year,Cable,37,46.68,1.0,0,0,0
+C6726,One year,DSL,20,18.38,2.0,0,0,0
+C6727,Two year,Fiber,22,74.57,0.0,1,0,0
+C6728,One year,Cable,56,56.39,2.0,0,0,0
+C6729,Monthly,DSL,3,46.27,0.0,1,0,0
+C6730,One year,Fiber,47,78.99,1.0,1,0,0
+C6731,Two year,DSL,48,33.44,0.0,0,0,0
+C6732,Two year,Fiber,54,76.05,1.0,0,0,0
+C6733,One year,DSL,16,35.3,1.0,0,0,0
+C6734,Monthly,Cable,51,51.8,2.0,0,0,0
+C6735,Two year,Fiber,52,85.54,2.0,0,0,0
+C6736,Monthly,Fiber,22,68.03,0.0,0,0,0
+C6737,Monthly,Cable,19,30.53,2.0,2,0,0
+C6738,Monthly,Cable,8,46.94,2.0,1,50,1
+C6739,Monthly,Fiber,9,58.19,0.0,0,0,0
+C6740,Two year,DSL,31,,0.0,0,0,0
+C6741,Monthly,DSL,22,47.1,2.0,0,0,1
+C6742,Two year,DSL,36,39.03,2.0,1,0,0
+C6743,Monthly,Fiber,7,64.29,0.0,0,0,0
+C6744,One year,Fiber,19,69.21,3.0,3,0,0
+C6745,Monthly,DSL,6,43.61,0.0,2,0,0
+C6746,Monthly,Fiber,15,72.07,1.0,0,0,0
+C6747,Monthly,DSL,29,49.25,2.0,0,0,0
+C6748,Two year,Cable,26,42.45,4.0,3,0,0
+C6749,Monthly,Cable,44,52.58,2.0,0,25,1
+C6750,Monthly,Cable,35,51.48,0.0,0,0,0
+C6751,One year,Cable,71,43.4,2.0,0,0,0
+C6752,Monthly,Cable,6,53.26,2.0,0,50,1
+C6753,Monthly,Fiber,4,76.09,1.0,0,0,0
+C6754,Monthly,DSL,10,45.01,2.0,1,0,1
+C6755,Two year,Fiber,22,54.43,2.0,0,0,0
+C6756,Monthly,Cable,8,51.67,2.0,1,0,0
+C6757,Monthly,Fiber,4,75.46,0.0,0,0,0
+C6758,Two year,Cable,38,60.15,1.0,1,0,0
+C6759,Two year,Cable,38,,1.0,0,0,0
+C6760,One year,Cable,23,50.92,2.0,3,25,1
+C6761,Monthly,Cable,21,45.03,3.0,0,0,0
+C6762,Two year,Cable,19,62.2,0.0,1,0,0
+C6763,Monthly,Cable,15,,1.0,0,0,0
+C6764,Monthly,Cable,6,62.75,2.0,0,25,1
+C6765,Monthly,Fiber,7,71.47,1.0,0,0,0
+C6766,Monthly,DSL,42,37.97,,1,0,0
+C6767,Monthly,Fiber,8,64.07,0.0,1,50,1
+C6768,Two year,Cable,31,39.88,1.0,0,0,0
+C6769,Monthly,Fiber,28,72.84,0.0,3,25,1
+C6770,Two year,Fiber,72,69.07,2.0,0,0,0
+C6771,Monthly,DSL,25,,0.0,0,0,0
+C6772,One year,Fiber,23,59.47,2.0,1,0,0
+C6773,Monthly,Fiber,12,59.88,0.0,0,0,0
+C6774,Monthly,Fiber,12,78.92,0.0,0,0,0
+C6775,Monthly,DSL,15,28.18,3.0,0,0,0
+C6776,Monthly,Fiber,56,61.47,,2,0,0
+C6777,Monthly,Cable,20,33.44,0.0,1,0,0
+C6778,One year,DSL,14,27.77,5.0,0,0,0
+C6779,Two year,Cable,42,54.81,1.0,0,0,0
+C6780,Monthly,DSL,5,42.48,,1,50,1
+C6781,Monthly,Fiber,28,54.99,,0,25,1
+C6782,Monthly,DSL,27,37.7,1.0,1,0,0
+C6783,Two year,Cable,48,42.26,0.0,0,0,0
+C6784,One year,DSL,59,29.21,1.0,0,0,0
+C6785,One year,Cable,72,54.69,1.0,1,0,0
+C6786,One year,Cable,27,48.43,0.0,0,0,0
+C6787,Monthly,Fiber,16,72.1,0.0,0,0,0
+C6788,Two year,Cable,22,54.82,1.0,1,0,0
+C6789,Two year,DSL,36,39.66,1.0,0,0,0
+C6790,One year,DSL,29,37.49,0.0,0,0,0
+C6791,Monthly,Cable,22,56.78,2.0,0,0,0
+C6792,Monthly,Fiber,15,65.76,2.0,1,25,1
+C6793,Monthly,Fiber,25,62.52,2.0,1,0,0
+C6794,Monthly,Fiber,7,63.02,2.0,4,50,1
+C6795,Monthly,DSL,4,34.99,2.0,0,0,0
+C6796,Two year,DSL,16,28.44,0.0,0,0,0
+C6797,Monthly,Cable,33,,1.0,0,0,0
+C6798,Monthly,Cable,22,48.58,0.0,0,0,0
+C6799,Monthly,DSL,1,46.98,0.0,0,0,0
+C6800,Monthly,DSL,6,27.2,0.0,2,0,0
+C6801,One year,Fiber,30,79.61,0.0,3,0,0
+C6802,Monthly,Fiber,36,75.65,2.0,1,0,0
+C6803,Two year,Cable,35,68.37,2.0,0,0,0
+C6804,One year,Fiber,35,65.03,3.0,0,0,0
+C6805,Two year,Fiber,44,74.52,1.0,0,0,0
+C6806,Two year,Fiber,28,65.66,1.0,0,0,0
+C6807,Monthly,Cable,2,47.07,3.0,3,50,1
+C6808,Monthly,Fiber,20,72.47,1.0,1,0,0
+C6809,Monthly,DSL,72,42.6,1.0,0,0,0
+C6810,Monthly,DSL,16,46.86,0.0,0,0,0
+C6811,One year,Cable,53,47.36,1.0,0,0,0
+C6812,Monthly,DSL,9,29.61,5.0,1,25,1
+C6813,One year,Fiber,72,71.15,0.0,0,0,0
+C6814,Monthly,Fiber,12,79.13,0.0,1,0,0
+C6815,Monthly,Fiber,4,75.13,2.0,0,0,0
+C6816,One year,Fiber,20,75.68,3.0,1,0,0
+C6817,Monthly,Cable,32,57.85,1.0,2,0,0
+C6818,Monthly,DSL,15,35.65,1.0,0,0,0
+C6819,Monthly,Cable,1,55.23,2.0,1,50,1
+C6820,Two year,DSL,30,51.76,2.0,1,0,0
+C6821,One year,Cable,38,54.93,0.0,1,0,0
+C6822,Monthly,Cable,8,45.38,0.0,0,50,1
+C6823,Monthly,Fiber,14,67.43,2.0,1,0,0
+C6824,Monthly,Fiber,13,68.61,0.0,0,0,0
+C6825,Monthly,DSL,15,37.87,3.0,1,50,1
+C6826,One year,Fiber,57,75.43,0.0,1,0,0
+C6827,Monthly,Cable,13,38.21,0.0,0,0,0
+C6828,Two year,DSL,31,29.43,2.0,0,0,0
+C6829,Two year,Fiber,42,67.22,0.0,2,0,0
+C6830,One year,Fiber,62,62.18,0.0,0,0,0
+C6831,Monthly,Fiber,29,54.21,1.0,0,0,0
+C6832,One year,Cable,11,40.34,0.0,0,0,0
+C6833,Monthly,DSL,15,,0.0,0,0,0
+C6834,One year,Cable,21,39.68,1.0,1,0,0
+C6835,Two year,Fiber,37,82.95,1.0,1,0,0
+C6836,One year,Fiber,62,70.55,1.0,1,0,0
+C6837,Monthly,DSL,20,36.33,0.0,1,0,0
+C6838,One year,Cable,44,65.13,1.0,2,0,0
+C6839,Two year,Fiber,68,85.83,0.0,0,0,0
+C6840,Monthly,Fiber,40,60.73,2.0,0,0,0
+C6841,Two year,DSL,22,43.37,1.0,0,0,0
+C6842,Monthly,Cable,8,55.11,1.0,0,0,1
+C6843,Monthly,DSL,7,29.52,0.0,0,0,0
+C6844,One year,DSL,5,32.53,0.0,0,0,0
+C6845,One year,Cable,43,42.78,1.0,0,0,0
+C6846,Monthly,DSL,33,48.53,0.0,1,0,0
+C6847,Monthly,Cable,1,71.31,0.0,2,25,1
+C6848,One year,Fiber,41,58.59,1.0,2,0,0
+C6849,Monthly,Cable,18,43.8,0.0,1,0,0
+C6850,Monthly,DSL,13,33.83,4.0,1,0,0
+C6851,Monthly,DSL,5,27.58,2.0,1,0,0
+C6852,One year,Cable,35,58.78,1.0,0,0,0
+C6853,Monthly,Cable,7,52.12,4.0,0,50,1
+C6854,One year,Cable,35,48.15,3.0,1,0,0
+C6855,One year,Cable,66,36.78,1.0,0,0,0
+C6856,One year,Cable,51,37.3,0.0,0,0,0
+C6857,Two year,Cable,29,,2.0,1,0,0
+C6858,Monthly,DSL,7,19.57,2.0,1,0,0
+C6859,One year,DSL,29,41.71,,1,0,0
+C6860,Monthly,DSL,1,31.39,0.0,2,25,1
+C6861,Monthly,Fiber,4,78.39,1.0,0,50,1
+C6862,Monthly,Cable,33,52.7,1.0,1,0,0
+C6863,Monthly,Fiber,1,74.97,2.0,1,25,1
+C6864,Monthly,DSL,47,38.44,1.0,0,0,0
+C6865,Monthly,Fiber,1,64.82,3.0,1,50,1
+C6866,One year,Fiber,53,65.29,0.0,0,0,0
+C6867,Two year,DSL,18,32.16,1.0,2,0,0
+C6868,Monthly,Cable,28,51.24,0.0,1,0,1
+C6869,Monthly,DSL,5,41.54,,1,0,0
+C6870,Monthly,Cable,6,48.45,1.0,1,0,0
+C6871,Monthly,Fiber,4,80.99,1.0,1,0,0
+C6872,Monthly,Fiber,27,66.78,0.0,0,0,0
+C6873,One year,DSL,70,25.97,0.0,1,0,0
+C6874,Monthly,Fiber,1,64.26,2.0,2,0,0
+C6875,Two year,Fiber,11,65.1,1.0,0,0,0
+C6876,One year,Fiber,27,81.66,0.0,0,0,0
+C6877,One year,Fiber,18,76.99,2.0,1,0,0
+C6878,Monthly,Fiber,43,73.51,1.0,0,0,0
+C6879,Monthly,Fiber,12,69.61,0.0,2,25,1
+C6880,Two year,DSL,67,37.53,1.0,1,0,0
+C6881,One year,Fiber,22,60.46,1.0,1,0,0
+C6882,Two year,Fiber,39,,1.0,0,0,0
+C6883,Monthly,Cable,28,54.87,3.0,1,50,1
+C6884,Monthly,Fiber,17,78.66,2.0,0,0,0
+C6885,One year,DSL,53,44.87,0.0,0,0,0
+C6886,Monthly,Cable,4,49.96,1.0,0,0,0
+C6887,Monthly,Fiber,6,69.22,0.0,0,0,0
+C6888,Monthly,Cable,4,,0.0,0,0,0
+C6889,One year,Cable,35,49.67,2.0,0,0,0
+C6890,Monthly,DSL,5,33.84,0.0,1,0,0
+C6891,One year,DSL,23,20.41,3.0,0,0,0
+C6892,Monthly,DSL,21,37.25,2.0,1,0,0
+C6893,Monthly,Fiber,7,60.56,1.0,1,0,0
+C6894,Monthly,Cable,6,48.62,2.0,0,0,0
+C6895,One year,Cable,20,68.49,1.0,0,0,0
+C6896,Monthly,Fiber,14,83.99,1.0,4,50,1
+C6897,One year,Cable,31,38.37,2.0,0,0,0
+C6898,Monthly,DSL,5,36.73,0.0,1,0,0
+C6899,Two year,Fiber,42,73.06,2.0,0,0,0
+C6900,Monthly,DSL,8,47.86,3.0,0,50,1
+C6901,Monthly,Cable,7,66.34,2.0,0,0,0
+C6902,Monthly,Cable,11,50.47,0.0,1,25,1
+C6903,Monthly,DSL,9,30.99,0.0,0,0,0
+C6904,Monthly,Fiber,25,73.35,1.0,0,0,0
+C6905,One year,DSL,72,39.25,1.0,0,0,0
+C6906,One year,DSL,40,20.69,1.0,1,0,0
+C6907,One year,Fiber,35,72.68,,1,0,0
+C6908,Monthly,Cable,44,,0.0,0,0,0
+C6909,One year,Fiber,36,83.59,,0,25,1
+C6910,One year,Cable,39,55.21,2.0,1,0,0
+C6911,Monthly,Cable,8,52.28,0.0,0,0,1
+C6912,Monthly,Cable,28,56.93,2.0,0,0,0
+C6913,Monthly,DSL,30,33.98,0.0,0,0,0
+C6914,One year,DSL,32,36.53,2.0,2,0,0
+C6915,Monthly,Fiber,17,72.99,2.0,0,0,1
+C6916,One year,Fiber,32,55.73,2.0,1,50,1
+C6917,Monthly,DSL,38,,2.0,1,0,0
+C6918,Monthly,Fiber,6,78.34,3.0,0,25,1
+C6919,One year,Fiber,37,76.16,1.0,0,0,0
+C6920,Two year,Fiber,42,79.07,1.0,0,0,0
+C6921,One year,Cable,28,40.88,2.0,0,0,0
+C6922,One year,Cable,15,51.9,0.0,0,0,0
+C6923,Monthly,Cable,6,48.76,1.0,0,0,0
+C6924,Two year,DSL,33,,1.0,0,0,0
+C6925,One year,Cable,46,40.5,1.0,0,0,0
+C6926,Two year,Fiber,36,62.79,0.0,0,0,0
+C6927,Two year,Cable,36,49.18,1.0,0,0,0
+C6928,Monthly,DSL,32,26.47,3.0,0,50,1
+C6929,Two year,Cable,46,47.24,1.0,2,0,0
+C6930,Monthly,Fiber,10,60.72,2.0,0,50,1
+C6931,One year,Fiber,24,73.81,0.0,0,0,0
+C6932,Monthly,Fiber,16,86.37,1.0,0,0,0
+C6933,Monthly,Fiber,25,73.34,3.0,0,25,1
+C6934,One year,DSL,29,34.28,1.0,1,0,0
+C6935,Monthly,Cable,10,38.87,2.0,1,50,1
+C6936,One year,Cable,41,44.23,3.0,1,0,0
+C6937,Monthly,Fiber,5,75.19,0.0,0,25,1
+C6938,Monthly,DSL,14,36.24,1.0,0,0,0
+C6939,Monthly,Cable,2,48.03,2.0,1,50,1
+C6940,One year,Cable,54,34.89,3.0,0,0,0
+C6941,One year,Cable,24,40.84,3.0,1,0,0
+C6942,Two year,Cable,68,52.89,,0,0,0
+C6943,Monthly,Cable,12,41.77,0.0,0,0,0
+C6944,Two year,DSL,10,41.36,2.0,0,0,0
+C6945,Monthly,Fiber,3,70.63,2.0,1,0,0
+C6946,Two year,Cable,40,41.89,1.0,2,0,0
+C6947,One year,DSL,29,49.46,1.0,0,0,0
+C6948,Monthly,Fiber,16,49.42,1.0,1,0,0
+C6949,Two year,Cable,41,46.29,0.0,1,0,0
+C6950,Monthly,DSL,36,22.75,1.0,2,0,0
+C6951,One year,DSL,50,31.9,0.0,0,0,0
+C6952,Monthly,Cable,12,54.1,1.0,1,0,0
+C6953,One year,Cable,24,60.53,1.0,1,0,0
+C6954,Two year,Cable,36,53.11,0.0,2,0,0
+C6955,Monthly,Cable,5,48.09,1.0,0,0,0
+C6956,Monthly,Cable,10,51.73,2.0,0,0,0
+C6957,Two year,DSL,37,24.94,1.0,2,0,0
+C6958,Monthly,DSL,25,33.75,1.0,2,0,0
+C6959,Monthly,Fiber,61,76.16,0.0,0,0,0
+C6960,Monthly,Fiber,5,72.19,0.0,1,0,0
+C6961,Monthly,Cable,5,55.38,3.0,0,25,1
+C6962,Monthly,DSL,22,31.26,0.0,1,0,0
+C6963,Monthly,Fiber,13,74.66,2.0,0,50,1
+C6964,One year,Cable,55,48.75,1.0,1,0,0
+C6965,Monthly,Cable,26,42.45,2.0,0,0,0
+C6966,Monthly,Fiber,10,57.17,0.0,0,0,0
+C6967,Monthly,Cable,25,30.99,3.0,0,25,1
+C6968,Monthly,Fiber,38,62.56,2.0,0,0,0
+C6969,Monthly,Cable,24,45.84,2.0,2,0,0
+C6970,One year,Fiber,31,71.1,1.0,3,0,0
+C6971,One year,Fiber,22,63.4,1.0,0,0,0
+C6972,One year,Cable,39,40.16,0.0,0,0,0
+C6973,Monthly,Cable,16,52.65,0.0,0,0,0
+C6974,Monthly,Fiber,27,73.62,1.0,0,50,1
+C6975,One year,Fiber,41,74.04,1.0,0,0,0
+C6976,One year,DSL,34,38.09,1.0,0,0,0
+C6977,One year,Cable,16,45.14,1.0,0,0,0
+C6978,Monthly,DSL,10,38.44,0.0,0,0,0
+C6979,Two year,Fiber,27,73.92,0.0,0,0,0
+C6980,Monthly,DSL,6,42.6,1.0,0,0,0
+C6981,One year,Cable,40,47.9,1.0,0,0,0
+C6982,One year,Cable,52,41.47,2.0,1,0,0
+C6983,One year,Fiber,45,78.36,1.0,0,0,0
+C6984,Monthly,Cable,12,57.66,2.0,0,0,0
+C6985,Two year,Cable,32,48.53,0.0,0,0,0
+C6986,Monthly,Fiber,22,52.24,,0,0,0
+C6987,Monthly,Cable,6,43.02,4.0,0,50,1
+C6988,Monthly,Fiber,8,77.94,1.0,1,50,1
+C6989,One year,Fiber,72,64.3,2.0,0,0,0
+C6990,Monthly,Cable,51,45.36,0.0,0,0,0
+C6991,Monthly,DSL,9,43.46,3.0,0,0,0
+C6992,Two year,Fiber,11,70.76,0.0,0,0,0
+C6993,Monthly,Cable,14,50.04,1.0,0,25,1
+C6994,Monthly,Cable,10,44.1,1.0,3,0,0
+C6995,Monthly,DSL,14,37.41,1.0,1,0,0
+C6996,One year,Cable,27,51.29,1.0,1,0,0
+C6997,One year,DSL,29,40.11,1.0,0,0,0
+C6998,One year,Cable,48,35.57,1.0,0,0,0
+C6999,Monthly,Cable,25,59.63,2.0,1,0,0
