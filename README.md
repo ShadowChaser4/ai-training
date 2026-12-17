@@ -61,6 +61,8 @@ Homework: `assignments/day_5/day5_assignment.ipynb` takes about 2 hours. PCA on 
 |---|---|
 | `day_6/01_cnn_digits.ipynb` | Convolution, pooling and a CNN on MNIST, compared with the Day 5 network (use Google Colab) |
 
+Practice for students, with gaps to fill in: `day_6/exercises/01_neural_network_practice.ipynb`. A network for California house prices (Kaggle, regression), then a CNN for handwritten digits. The finished version is in `day_6/exercises/solution/`.
+
 ## Assignments
 
 `assignments/churn/churn_assignment.ipynb` takes about 2 hours. Students predict which customers of an internet provider will cancel. It uses the tools from Days 2 to 4.
