@@ -6,3 +6,8 @@ __pycache__/
 *.pptx
 # instructor solutions (the repo is public)
 assignments/*/solution/
+# downloaded or made by the YOLO demo
+*.pt
+day_7/*.avi
+day_7/*.mp4
+day_7/street.jpg

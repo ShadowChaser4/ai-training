@@ -60,9 +60,18 @@ Homework: `assignments/day_5/day5_assignment.ipynb` takes about 2 hours. PCA on 
 | Notebook | Topics |
 |---|---|
 | `day_6/01_cnn_digits.ipynb` | Convolution, pooling and a CNN on MNIST, compared with the Day 5 network (use Google Colab) |
-| `day_6/02_see_inside_the_network.ipynb` | Dense and convolutional networks on MNIST, written with plain TensorFlow, with pictures of which neurons switch on, what a dense layer does, and what convolution and max pooling do (use Google Colab) |
+| `day_6/02_see_inside_the_network.ipynb` | Dense network and CNN on MNIST in Keras: the train, validation and test split, training against validation curves, which neurons switch on, what a dense layer does, and what convolution and max pooling do (use Google Colab) |
 
 Practice for students, with gaps to fill in: `day_6/exercises/01_neural_network_practice.ipynb`. A network for California house prices (Kaggle, regression), then a CNN for handwritten digits. The finished version is in `day_6/exercises/solution/`.
+
+## Day 7
+
+| Notebook | Topics |
+|---|---|
+| `day_7/exercises/01_transfer_learning_exercise.ipynb` | Flower photos: a CNN from scratch and its mistakes, a pretrained MobileNetV2, feature extraction (with gaps to fill in) and fine-tuning (use Google Colab) |
+| `day_7/02_yolo_demo.ipynb` | YOLO object detection on a photo, a video and a live webcam, with nothing to fill in (use Google Colab) |
+
+The finished version is in `day_7/exercises/solution/`.
 
 ## Assignments
 
